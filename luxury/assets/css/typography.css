@@ -1,0 +1,151 @@
+/* Readability and control sizing refinement. Loaded after the original design layers. */
+:root{--muted:#b8b8b8;--readable-secondary:#b8b8b8}
+html{scroll-padding-top:100px}
+section[id]{scroll-margin-top:100px}
+body{font-size:16px;line-height:1.7}
+.brand{font-size:16px;letter-spacing:.18em}
+.nav-link{font-size:16px;letter-spacing:.025em}
+.nav-actions{gap:20px}
+.language-select,.language-select select{font-size:14px}
+.btn{min-height:48px;padding:13px 20px;font-size:15px;letter-spacing:.035em}
+.btn-nav{min-height:48px;padding:12px 18px}
+.btn-nav i{font-size:12px}
+.eyebrow{font-size:12px;letter-spacing:.14em}
+.hero h1{font-size:clamp(64px,5vw,72px);line-height:1.12;letter-spacing:-.02em}
+.hero-description{max-width:490px;font-size:18px;line-height:1.7;color:#e0ded9}
+.hero-link,.text-link,.detail-link{font-size:14px;letter-spacing:.025em}
+.hero-link i,.text-link i,.detail-link i{font-size:13px}
+.hero-index{font-size:12px}
+.hero-caption{font-size:10px;letter-spacing:.12em}
+.booking-panel{grid-template-columns:230px minmax(0,1fr);gap:30px;padding:28px 30px 24px}
+.booking-intro .eyebrow{margin-bottom:9px;font-size:12px}
+.booking-intro h2{font-size:24px;line-height:1.3}
+.booking-intro>p:last-child{font-size:15px}
+.booking-fields{gap:18px 14px}
+.field{font-size:14px;line-height:1.4;letter-spacing:.015em}
+.input-wrap{gap:11px;margin-top:7px}
+.input-wrap i{font-size:17px}
+.input-wrap input{height:47px;font-size:16px}
+.search-button{min-height:51px;font-size:15px}
+.form-message{min-height:20px;font-size:13px}
+.section{padding:clamp(78px,7vw,108px) 0}
+.section-heading{margin-bottom:42px}
+.section-heading .eyebrow{margin-bottom:15px}
+.section-heading h2{font-size:clamp(40px,3.2vw,48px);line-height:1.18;letter-spacing:-.015em}
+.section-heading>p{font-size:16px;line-height:1.75}
+.vehicle-card{display:flex;flex-direction:column}
+.vehicle-image{height:205px;flex:none}
+.vehicle-number{font-size:11px}
+.vehicle-info{display:flex;flex:1;flex-direction:column;padding:20px 18px 18px}
+.vehicle-category{font-size:11px;letter-spacing:.12em}
+.vehicle-info h3{min-height:58px;margin-bottom:13px;font-size:22px;line-height:1.3;letter-spacing:-.01em}
+.vehicle-specs{gap:10px;padding:14px 0;font-size:14px;line-height:1.5;color:#c2c2c2}
+.vehicle-specs span{gap:10px}
+.vehicle-specs i{width:16px;font-size:14px}
+.vehicle-bottom{gap:10px;margin-top:auto;padding:15px 0 16px}
+.price strong{font-size:24px}
+.price span{font-size:14px;color:#c2c2c2}
+.detail-link{font-size:13px;white-space:nowrap}
+.btn-outline-gold{min-height:48px;padding:12px;font-size:14px}
+.fleet-footer{margin-top:28px;padding-top:20px;font-size:14px}
+.benefit{min-height:248px;padding:32px 24px 25px}
+.benefit-icon{width:42px;height:42px;margin-bottom:25px;font-size:16px}
+.benefit-no{font-size:12px;color:#aaa59c}
+.benefit h3,.step-card h3{font-size:22px;line-height:1.35}
+.benefit p,.step-card p{max-width:290px;font-size:15px;line-height:1.75;color:#c2c2c2}
+.step-no{font-size:17px}
+.step-rule{margin:18px 0 23px}
+.testimonial-mark{height:54px;font-size:78px}
+.testimonials-section .eyebrow{font-size:12px}
+.testimonials-section h2{margin:0 auto 22px;font:400 clamp(32px,2.5vw,36px)/1.45 var(--serif);letter-spacing:-.01em}
+.stars{font-size:14px}
+.testimonial-meta>span:last-child{font-size:12px;letter-spacing:.12em}
+.sample-note{font-size:12px;color:#aaa}
+.cta-inner .eyebrow{font-size:12px}
+.cta-inner h2{font-size:clamp(44px,3.8vw,54px);line-height:1.22}
+.cta-inner .btn{min-height:51px;padding:14px 21px}
+.site-footer h3{font-size:18px}
+.footer-description{font-size:15px;line-height:1.75;color:#b8b8b8}
+.site-footer .col-6>a,.site-footer .col-lg-3>a{margin-bottom:11px;font-size:14px;line-height:1.6;color:#b8b8b8}
+.footer-hours{font-size:13px;line-height:1.75;color:#aaa}
+.social-links a{font-size:17px}
+.footer-bottom{font-size:12px;color:#aaa}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline-offset:4px}
+@media(max-width:1199.98px){
+  .nav-link{font-size:15px}
+  .booking-panel{grid-template-columns:205px minmax(0,1fr);gap:22px;padding-right:22px;padding-left:22px}
+  .booking-fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 14px}
+  .field-location{grid-column:span 1}
+  .search-button{grid-column:span 2}
+  .form-message{grid-column:1/-1}
+  .vehicle-image{height:190px}
+  .vehicle-info h3{font-size:21px}
+  .vehicle-specs{font-size:13px}
+  .benefit{padding-right:18px;padding-left:18px}
+}
+@media(max-width:991.98px){
+  html{scroll-padding-top:110px}
+  section[id]{scroll-margin-top:110px}
+  .nav-link{font-size:16px}
+  .booking-panel{grid-template-columns:1fr;gap:18px}
+  .booking-fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px}
+  .field-location{grid-column:span 1}
+  .search-button{grid-column:span 2}
+  .form-message{grid-column:1/-1}
+  .section{padding:76px 0}
+  .vehicle-info h3{font-size:22px}
+  .vehicle-specs{font-size:14px}
+}
+@media(max-width:767.98px){
+  html{scroll-padding-top:250px}
+  section[id]{scroll-margin-top:250px}
+  .hero h1{font-size:clamp(48px,9vw,64px)}
+  .hero-description{max-width:440px;font-size:17px}
+  .section{padding:68px 0}
+  .section-heading h2{font-size:40px}
+  .section-heading>p{font-size:15px}
+  .vehicle-image{height:clamp(170px,30vw,210px)}
+  .benefit{min-height:220px}
+  .cta-inner h2{font-size:46px}
+}
+@media(max-width:575.98px){
+  html{scroll-padding-top:245px}
+  section[id]{scroll-margin-top:245px}
+  .navbar{min-height:68px}
+  .brand{font-size:14px}
+  .nav-actions{gap:15px}
+  .language-select,.language-select select{font-size:14px}
+  .hero h1{font-size:clamp(43px,12vw,56px)}
+  .hero-description{font-size:16px;line-height:1.65}
+  .hero-caption{font-size:8px;letter-spacing:.08em}
+  .booking-panel{padding:21px 17px 16px}
+  .booking-fields{gap:14px 12px}
+  .field{font-size:13px}
+  .input-wrap input{height:45px;font-size:15px}
+  .search-button{min-height:50px}
+  .section{padding:60px 0}
+  .section-heading{gap:11px;margin-bottom:28px}
+  .section-heading h2{font-size:36px}
+  .section-heading>p{font-size:14px}
+  .vehicle-image{height:clamp(145px,42vw,190px)}
+  .vehicle-info{padding:15px 13px}
+  .vehicle-info h3{min-height:58px;font-size:19px}
+  .vehicle-category{font-size:9px}
+  .vehicle-specs{gap:8px;font-size:12px}
+  .vehicle-specs i{font-size:12px}
+  .price strong{font-size:22px}
+  .price span{font-size:12px}
+  .detail-link{font-size:11px}
+  .btn-outline-gold{min-height:46px;font-size:12px}
+  .benefit{min-height:0;padding:22px 18px}
+  .benefit h3,.step-card h3{font-size:20px}
+  .benefit p,.step-card p{font-size:14px}
+  .steps-grid{gap:24px}
+  .testimonials-section h2{font-size:30px}
+  .cta-inner h2{font-size:38px}
+  .site-footer{padding-top:45px}
+  .site-footer h3{font-size:17px}
+  .footer-description{font-size:14px}
+  .site-footer .col-6>a,.site-footer .col-lg-3>a{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

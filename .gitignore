@@ -1,0 +1,8 @@
+# IDE and OS
+/.idea/
+/.vscode/
+.settings
+.buildpath
+.DS_Store
+.project
+Thumbs.db

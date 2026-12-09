@@ -1,0 +1,70 @@
+/* Step 6 confirmation presentation; progress and booking summary foundations are shared. */
+.confirmation-page-intro{padding:clamp(26px,3.5vw,44px) 0 24px;background:#111}
+.confirmation-page-intro .breadcrumb{margin:0 0 17px}
+.confirmation-page-intro .eyebrow{margin-bottom:8px;font-size:12px}
+.confirmation-page-intro h1{margin:0 0 9px;font:400 clamp(40px,4vw,48px)/1.16 var(--serif);letter-spacing:-.015em}
+.confirmation-intro-copy{max-width:730px;margin:0;color:#c2c2c2;font-size:16px;line-height:1.7}
+.confirmation-main{padding:25px 0 clamp(64px,7vw,92px)}
+.confirmation-hero{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:17px 20px;margin-bottom:23px;padding:25px 27px;background:var(--surface);border:1px solid #c9a96e65}
+.confirmation-icon{display:grid;place-items:center;width:58px;height:58px;border:1px solid var(--gold);border-radius:50%;color:var(--gold-hover);font-size:24px}
+.confirmation-hero-copy{min-width:0}
+.confirmation-hero-copy .eyebrow{margin-bottom:6px;font-size:12px}
+.confirmation-hero-copy h2{margin:0 0 6px;color:var(--text);font:400 clamp(26px,2.7vw,32px)/1.25 var(--serif)}
+.confirmation-hero-copy>p:last-child{margin:0;color:#b8b8b8;font-size:15px;line-height:1.55}
+.confirmation-reference{display:flex;flex-direction:column;gap:4px;text-align:right}
+.confirmation-reference span{color:#b8b8b8;font-size:12px;font-weight:600;letter-spacing:.1em}
+.confirmation-reference strong{color:var(--gold-hover);font:400 clamp(21px,2.1vw,26px)/1.3 var(--serif);overflow-wrap:anywhere}
+.confirmation-statuses{display:grid;grid-column:1/-1;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.status-card{display:grid;grid-template-columns:1fr auto;align-items:center;gap:5px 12px;padding:13px 15px;border:1px solid #ffffff25;background:#111}
+.status-card>span{color:#b8b8b8;font-size:14px}
+.status-badge{display:inline-flex;align-items:center;justify-content:center;padding:5px 10px;border:1px solid #c9a96e70;color:#ead6ae;font-size:13px;font-weight:700;line-height:1.35}
+.status-card small{grid-column:1/-1;color:#b8b8b8;font-size:13px;line-height:1.45}
+.confirmation-demo-notice{display:flex;grid-column:1/-1;align-items:flex-start;gap:9px;margin:0;color:#b8b8b8;font-size:13px;line-height:1.55}
+.confirmation-demo-notice i{flex:none;margin-top:3px;color:var(--gold)}
+.confirmation-hero[data-reservation-status="confirmed"] .confirmation-icon{background:#c9a96e16}
+.confirmation-hero[data-reservation-status="cancelled"] .confirmation-icon,.confirmation-hero[data-reservation-status="not_confirmed"] .confirmation-icon{border-color:#d39a8a;color:#e6b2a4}
+.confirmation-layout{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(330px,.9fr);gap:22px;align-items:start}
+.confirmation-details-column{display:grid;gap:16px;min-width:0}
+.confirmation-card{min-width:0;padding:23px;background:var(--surface);border:1px solid var(--line)}
+.confirmation-card-heading{display:flex;align-items:center;gap:13px;margin:0 0 18px}
+.confirmation-card-icon{display:grid;flex:none;place-items:center;width:40px;height:40px;border:1px solid #c9a96e65;color:var(--gold);font-size:16px}
+.confirmation-card-heading .eyebrow{margin-bottom:4px;font-size:11px}
+.confirmation-card-heading h2{margin:0;color:var(--text);font:400 clamp(24px,2.2vw,28px)/1.25 var(--serif)}
+.confirmation-vehicle{display:flex;align-items:center;gap:15px;min-width:0;padding:0 0 17px;border-bottom:1px solid #ffffff24}
+.confirmation-vehicle>img{width:148px;height:96px;flex:none;object-fit:cover;background:#252321}
+.confirmation-vehicle>img[hidden]{display:none}
+.confirmation-vehicle>div{min-width:0}
+.confirmation-vehicle>div>span{color:var(--gold);font-size:11px;font-weight:700;letter-spacing:.12em}
+.confirmation-vehicle h3{margin:3px 0 4px;color:var(--text);font:400 23px/1.3 var(--serif);overflow-wrap:anywhere}
+.confirmation-vehicle p{margin:0;color:#b8b8b8;font-size:14px;line-height:1.5}
+.confirmation-info-list{display:grid;gap:0;margin:0;padding:13px 0 0}
+.confirmation-info-list>div{display:flex;justify-content:space-between;gap:15px;padding:7px 0}
+.confirmation-info-list dt{flex:none;color:#b8b8b8;font-size:14px;font-weight:500;line-height:1.5}
+.confirmation-info-list dd{max-width:66%;margin:0;color:#f0eee9;font-size:15px;font-weight:600;line-height:1.5;text-align:right;overflow-wrap:anywhere}
+.confirmation-info-list [hidden]{display:none}
+.confirmation-service-group{padding:13px 0;border-top:1px solid #ffffff24}
+.confirmation-service-group h3{margin:0 0 9px;color:var(--text);font:400 18px/1.35 var(--serif)}
+.confirmation-service-group p{margin:0;color:#dedbd5;font-size:14px;line-height:1.55}
+.confirmation-service-group ul{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.confirmation-service-group li{display:flex;justify-content:space-between;gap:13px;color:#dedbd5;font-size:14px;line-height:1.5}
+.confirmation-service-group li strong{flex:none;color:var(--text);white-space:nowrap}
+.booking-summary-panel{position:sticky;top:108px}
+.confirmation-price-lines{display:grid;gap:13px;padding:15px 0;border-bottom:1px solid #ffffff24}
+.confirmation-price-group{min-width:0}
+.confirmation-subtotal{display:flex;justify-content:space-between;gap:12px;padding-top:12px;border-top:1px solid #ffffff24;color:#dedbd5;font-size:14px;font-weight:600}
+.confirmation-subtotal strong{color:var(--text);font-size:15px;white-space:nowrap}
+.confirmation-total{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 0 13px;color:var(--text);font-size:16px;font-weight:700}
+.confirmation-total strong{color:var(--gold-hover);font:400 clamp(28px,2.2vw,32px)/1.2 var(--serif);white-space:nowrap}
+.confirmation-payment-lines{display:grid;gap:10px;padding:13px 14px;border:1px solid #c9a96e55;background:#c9a96e0b}
+.confirmation-payment-lines>div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;color:#dedbd5;font-size:14px;line-height:1.45}
+.confirmation-payment-lines strong{flex:none;color:var(--text);font-size:15px;font-weight:700;text-align:right;overflow-wrap:anywhere}
+.confirmation-payment-lines>div:first-child strong{color:var(--gold-hover)}
+.confirmation-summary .summary-exclusion-note{margin-top:12px;color:#a9a9a9;font-size:12px;line-height:1.5}
+.confirmation-actions{display:flex;justify-content:flex-end;gap:13px;margin-top:20px}
+.confirmation-actions .btn{min-height:50px;font-size:15px}
+.confirmation-actions .btn-outline-gold{justify-content:center}
+.confirmation-actions .btn-gold{justify-content:center}
+@media(max-width:1199.98px){.confirmation-layout{grid-template-columns:minmax(0,1.35fr) minmax(305px,.9fr);gap:18px}.confirmation-card{padding:21px}.booking-summary-panel{padding:21px}}
+@media(max-width:991.98px){.confirmation-layout{grid-template-columns:1fr}.booking-summary-panel{position:static;top:auto;grid-row:1}.confirmation-details-column{grid-row:2}}
+@media(max-width:767.98px){.confirmation-main{padding-top:19px}.confirmation-page-intro .breadcrumb{margin-bottom:14px}.confirmation-hero{padding:21px;gap:14px}.confirmation-card{padding:20px}.reusable-booking-summary{padding:20px}.confirmation-vehicle>img{width:125px;height:85px}}
+@media(max-width:575.98px){.confirmation-page-intro h1{font-size:38px}.confirmation-hero{grid-template-columns:auto minmax(0,1fr);padding:18px 16px}.confirmation-icon{width:48px;height:48px;font-size:20px}.confirmation-reference{grid-column:1/-1;align-items:flex-start;text-align:left;padding:11px 0 0;border-top:1px solid #ffffff24}.confirmation-statuses{grid-template-columns:1fr}.status-card{grid-template-columns:1fr auto}.confirmation-demo-notice{font-size:12px}.confirmation-card{padding:18px}.confirmation-card-heading h2{font-size:24px}.confirmation-vehicle{align-items:flex-start;gap:11px}.confirmation-vehicle>img{width:100px;height:75px}.confirmation-vehicle h3{font-size:21px}.confirmation-info-list>div{gap:10px}.confirmation-info-list dt{font-size:13px}.confirmation-info-list dd{max-width:62%;font-size:14px}.confirmation-actions{align-items:stretch;flex-direction:column}.confirmation-actions .btn{width:100%}.confirmation-total{font-size:15px}.confirmation-total strong{font-size:29px}}

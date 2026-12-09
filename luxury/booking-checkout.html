@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review your Aurel rental and provide your checkout details.">
+  <title>Checkout | AUREL Luxury Car Rental</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/responsive.css" rel="stylesheet">
+  <link href="assets/css/typography.css" rel="stylesheet">
+  <link href="assets/css/booking.css" rel="stylesheet">
+  <link href="assets/css/booking-summary.css" rel="stylesheet">
+  <link href="assets/css/booking-checkout.css" rel="stylesheet">
+</head>
+<body>
+<header class="site-header">
+  <nav class="navbar navbar-expand-lg container" aria-label="Main navigation">
+    <a class="navbar-brand brand" href="index.html" aria-label="Aurel home"><span class="brand-mark">A</span><span>AUREL</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="cars.html">Fleet</a></li><li class="nav-item"><a class="nav-link" href="about.html">About</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li></ul>
+      <div class="nav-actions"><label class="language-select"><span class="visually-hidden">Language</span><i class="fa-solid fa-globe" aria-hidden="true"></i><select aria-label="Language"><option>EN</option><option>FR</option><option>IT</option></select></label><a class="btn btn-gold btn-nav" href="booking.html">Book Now <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+    </div>
+  </nav>
+</header>
+<main>
+  <section class="checkout-page-intro" aria-labelledby="checkoutTitle"><div class="container">
+    <nav aria-label="Breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item"><a href="booking.html">Your journey</a></li><li class="breadcrumb-item"><a href="booking-vehicles.html">Choose a vehicle</a></li><li class="breadcrumb-item"><a href="booking-extras.html">Extras</a></li><li class="breadcrumb-item"><a href="booking-protection.html">Protection Plan</a></li><li class="breadcrumb-item active" aria-current="page">Checkout</li></ol></nav>
+    <p class="eyebrow">AUREL RESERVATIONS · STEP 05</p><h1 id="checkoutTitle">Complete Your Booking</h1><p class="checkout-intro-copy">Review the details for your journey and provide the information needed for your rental.</p>
+  </div></section>
+  <section class="checkout-main"><div class="container">
+    <nav class="booking-progress" aria-label="Booking progress"><ol class="booking-steps"><li class="booking-step is-complete" aria-label="Date/Time &amp; Location, completed"><span class="step-indicator" aria-hidden="true"><span class="step-number">1</span><i class="step-check fa-solid fa-check"></i></span><span class="step-label">Date/Time &amp; Location</span></li><li class="booking-step is-complete" aria-label="Vehicle, completed"><span class="step-indicator" aria-hidden="true"><span class="step-number">2</span><i class="step-check fa-solid fa-check"></i></span><span class="step-label">Vehicle</span></li><li class="booking-step is-complete" aria-label="Extras, completed"><span class="step-indicator" aria-hidden="true"><span class="step-number">3</span><i class="step-check fa-solid fa-check"></i></span><span class="step-label">Extras</span></li><li class="booking-step is-complete" aria-label="Protection Plan, completed"><span class="step-indicator" aria-hidden="true"><span class="step-number">4</span><i class="step-check fa-solid fa-check"></i></span><span class="step-label">Protection Plan</span></li><li class="booking-step is-active" aria-label="Checkout, current step" aria-current="step"><span class="step-indicator" aria-hidden="true"><span class="step-number">5</span><i class="step-check fa-solid fa-check"></i></span><span class="step-label">Checkout</span></li><li class="booking-step is-upcoming" aria-label="Confirmation, upcoming"><span class="step-indicator" aria-hidden="true"><span class="step-number">6</span><i class="step-check fa-solid fa-check"></i></span><span class="step-label">Confirmation</span></li></ol></nav>
+    <div class="checkout-layout">
+      <form class="checkout-form" id="checkoutForm" novalidate>
+        <section class="checkout-block" aria-labelledby="personalDetailsTitle"><div class="checkout-block-title"><span class="checkout-block-icon"><i class="fa-regular fa-user" aria-hidden="true"></i></span><div><h2 id="personalDetailsTitle">Personal Details</h2><p>Your primary contact information</p></div></div>
+          <div class="checkout-fields">
+            <div class="checkout-field"><label for="firstName">First name <span aria-hidden="true">*</span></label><input id="firstName" name="firstName" type="text" autocomplete="given-name" placeholder="First name" required><small class="field-error">Enter your first name.</small></div>
+            <div class="checkout-field"><label for="lastName">Last name <span aria-hidden="true">*</span></label><input id="lastName" name="lastName" type="text" autocomplete="family-name" placeholder="Last name" required><small class="field-error">Enter your last name.</small></div>
+            <div class="checkout-field"><label for="email">Email address <span aria-hidden="true">*</span></label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><small class="field-error">Enter a valid email address.</small></div>
+            <div class="checkout-field"><label for="phone">Phone number <span aria-hidden="true">*</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+1 555 123 4567" required><small class="field-error">Enter your phone number.</small></div>
+          </div>
+        </section>
+        <section class="checkout-block" aria-labelledby="billingDetailsTitle"><div class="checkout-block-title"><span class="checkout-block-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span><div><h2 id="billingDetailsTitle">Billing Details</h2><p>Optional billing address details</p></div></div>
+          <div class="checkout-fields">
+            <div class="checkout-field checkout-field-wide"><label for="billingAddress">Street address</label><input id="billingAddress" name="billingAddress" type="text" autocomplete="street-address" placeholder="Street address"></div>
+            <div class="checkout-field"><label for="billingCity">City</label><input id="billingCity" name="billingCity" type="text" autocomplete="address-level2" placeholder="City"></div>
+            <div class="checkout-field"><label for="billingPostal">Postal code</label><input id="billingPostal" name="billingPostal" type="text" autocomplete="postal-code" placeholder="Postal code"></div>
+            <div class="checkout-field"><label for="country">Country <span aria-hidden="true">*</span></label><select id="country" name="country" autocomplete="country-name" required><option value="">Choose your country</option><option>United States</option><option>Canada</option><option>United Kingdom</option><option>Australia</option><option>Thailand</option><option>Other</option></select><small class="field-error">Choose your country.</small></div>
+          </div>
+        </section>
+        <section class="checkout-block" aria-labelledby="driverTitle"><div class="checkout-block-title"><span class="checkout-block-icon"><i class="fa-regular fa-id-card" aria-hidden="true"></i></span><div><h2 id="driverTitle">Driver</h2><p>Confirm who will drive the rental vehicle</p></div></div>
+          <label class="checkout-choice driver-confirm"><input id="primaryDriver" name="primaryDriver" type="checkbox" checked required><span><strong>Primary driver is the renter listed above</strong><small>Driver name should match the licence presented at pickup.</small></span></label>
+        </section>
+        <section class="checkout-block" aria-labelledby="notesTitle"><div class="checkout-block-title"><span class="checkout-block-icon"><i class="fa-regular fa-message" aria-hidden="true"></i></span><div><h2 id="notesTitle">Additional Information</h2><p>Optional requests for your rental</p></div></div>
+          <div class="checkout-field"><label for="notes">Special requests</label><textarea id="notes" name="notes" rows="3" placeholder="Add a note for your rental..."></textarea></div>
+        </section>
+        <section class="checkout-block" aria-labelledby="paymentTitle"><div class="checkout-block-title"><span class="checkout-block-icon"><i class="fa-regular fa-credit-card" aria-hidden="true"></i></span><div><h2 id="paymentTitle">Payment Method</h2><p id="paymentInstructions">Demo payment preference only. No payment details are collected.</p></div></div>
+          <div class="payment-options">
+            <label class="payment-choice"><input type="radio" name="paymentMethod" value="card-at-pickup" checked required><span class="payment-choice-icon"><i class="fa-regular fa-credit-card" aria-hidden="true"></i></span><span class="payment-choice-copy"><strong>Credit or debit card</strong><small>Payment is handled through an external provider. This demo does not collect card information.</small></span><i class="fa-solid fa-check payment-choice-check" aria-hidden="true"></i></label>
+            <label class="payment-choice"><input type="radio" name="paymentMethod" value="pay-at-pickup"><span class="payment-choice-icon"><i class="fa-solid fa-key" aria-hidden="true"></i></span><span class="payment-choice-copy"><strong>Pay at pickup</strong><small>Sample option only. Confirm available payment methods with the rental provider.</small></span><i class="fa-solid fa-check payment-choice-check" aria-hidden="true"></i></label>
+          </div>
+          <p class="advance-payment-note" id="advancePaymentNote"></p>
+        </section>
+        <section class="checkout-block terms-block" aria-labelledby="termsTitle"><div class="checkout-block-title"><span class="checkout-block-icon"><i class="fa-regular fa-pen-to-square" aria-hidden="true"></i></span><div><h2 id="termsTitle">Rental Terms and Signature</h2><p>Review and acknowledge the sample rental terms</p></div></div>
+          <label class="checkout-choice terms-choice"><input id="agreeTerms" name="agreeTerms" type="checkbox" required><span>I have reviewed and agree to the <a href="content.html#content-start">Terms and Conditions</a>.</span></label>
+          <small class="field-error terms-error">Accept the rental terms to continue.</small>
+          <p class="checkout-privacy-link">Read our <a href="content.html#content-start">Privacy Policy</a>.</p>
+          <div class="checkout-field signature-field"><label for="signature">Type your full name as signature <span aria-hidden="true">*</span></label><input id="signature" name="signature" type="text" autocomplete="name" placeholder="Full name" required><small class="field-error">Enter your full name as your signature.</small></div>
+        </section>
+        <div class="checkout-actions"><a class="btn btn-outline-gold" id="backToProtection" href="booking-protection.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to Protection Plan</a><button class="btn btn-gold" id="confirmBooking" type="submit"><span class="button-label">Confirm Booking</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button></div>
+        <p class="checkout-feedback" id="checkoutFeedback" role="status" aria-live="polite"></p>
+      </form>
+      <aside class="booking-summary-panel reusable-booking-summary checkout-summary" id="bookingSummary" aria-labelledby="bookingSummaryTitle">
+        <div class="summary-panel-heading"><div><p class="eyebrow">YOUR RESERVATION</p><h2 id="bookingSummaryTitle">Booking Summary</h2></div><i class="fa-regular fa-clipboard" aria-hidden="true"></i></div>
+        <section class="summary-vehicle" id="summaryVehicle" aria-label="Selected vehicle"><img id="summaryVehicleImage" src="" alt="" hidden><div><span class="summary-kicker" id="summaryVehicleCategory">VEHICLE TYPE</span><h3 id="summaryVehicleName">Vehicle not selected</h3><p id="summaryVehicleSpecs">Choose a vehicle to see its details.</p></div></section>
+        <dl class="summary-trip-list"><div><dt>Pickup location</dt><dd id="summaryPickupLocation">—</dd></div><div><dt>Pickup date &amp; time</dt><dd id="summaryPickupDate">—</dd></div><div><dt>Return location</dt><dd id="summaryReturnLocation">—</dd></div><div><dt>Return date &amp; time</dt><dd id="summaryReturnDate">—</dd></div><div><dt>Rental duration</dt><dd id="summaryDuration">—</dd></div></dl>
+        <div class="checkout-summary-lines">
+          <div class="summary-price-line"><span>Vehicle rental <small id="vehicleRateDetail">Selected dates</small></span><strong id="vehicleRentalSubtotal">—</strong></div>
+          <div class="checkout-summary-group"><div class="summary-price-line"><span>Extras</span><strong id="extrasSubtotal">$0.00</strong></div><ul id="summaryExtrasList" class="summary-extra-list"><li>No extras selected</li></ul></div>
+          <div class="summary-price-line"><span>Protection plan <small id="protectionRateDetail">No additional protection</small></span><strong id="protectionSubtotal">$0.00</strong></div>
+          <div class="summary-price-line conditional-charge" id="voucherRow" hidden><span>Voucher discount <small id="voucherCodeLabel"></small></span><strong id="voucherDiscount">−$0.00</strong></div>
+          <div class="summary-price-line conditional-charge" id="deliveryRow" hidden><span>Delivery and collection</span><strong id="deliverySubtotal">$0.00</strong></div>
+          <div class="summary-price-line conditional-charge" id="outOfHoursRow" hidden><span>Out-of-hours charge</span><strong id="outOfHoursSubtotal">$0.00</strong></div>
+          <div class="checkout-summary-subtotal"><span>Subtotal before tax</span><strong id="bookingSubtotal">$0.00</strong></div>
+          <div class="summary-price-line"><span>Taxes <small id="taxRateLabel">Sample estimate</small></span><strong id="taxSubtotal">$0.00</strong></div>
+        </div>
+        <div class="checkout-final-total"><span>Final booking total</span><strong id="finalBookingTotal">$0.00</strong></div>
+        <div class="checkout-payment-totals"><div><span>Amount payable now</span><strong id="amountPayableNow">$0.00</strong></div><div><span>Remaining balance</span><strong id="remainingBalance">$0.00</strong></div></div>
+        <p class="summary-exclusion-note">Sample estimate only. No reservation is created and no payment is collected.</p>
+      </aside>
+    </div>
+  </div></section>
+</main>
+<footer class="site-footer" id="siteFooter"><div class="container"><div class="row gy-5 footer-main"><div class="col-lg-4"><a class="navbar-brand brand" href="index.html"><span class="brand-mark">A</span><span>AUREL</span></a><p class="footer-description">A considered collection of remarkable cars, and a more personal way to travel.</p><div class="social-links"><a href="https://instagram.com" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="https://facebook.com" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="https://linkedin.com" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></div></div><div class="col-6 col-lg-2 offset-lg-1"><h3>Explore</h3><a href="index.html">Home</a><a href="cars.html">Our fleet</a><a href="about.html">About Aurel</a><a href="contact.html">Contact</a></div><div class="col-6 col-lg-2"><h3>Information</h3><a href="content.html#content-start">Terms &amp; Conditions</a><a href="content.html#content-start">Privacy Policy</a></div><div class="col-lg-3"><h3>Speak with us</h3><a href="mailto:concierge@aurel.example">concierge@aurel.example</a><a href="tel:+18005550188">+1 800 555 0188</a><p class="footer-hours">Concierge available daily<br>08:00 — 20:00</p></div></div><div class="footer-bottom"><span>© <span id="currentYear">2026</span> Aurel Motor Co. All rights reserved.</span><span>Crafted for the journey.</span></div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="assets/js/fleet-data.js"></script><script src="assets/js/booking-extras-data.js"></script><script src="assets/js/booking-protection-data.js"></script><script src="assets/js/booking-checkout-data.js"></script><script src="assets/js/booking-checkout.js"></script>
+</body>
+</html>

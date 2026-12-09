@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review the demonstration confirmation details for your Aurel rental.">
+  <title>Confirmation | AUREL Luxury Car Rental</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/responsive.css" rel="stylesheet">
+  <link href="assets/css/typography.css" rel="stylesheet">
+  <link href="assets/css/booking.css" rel="stylesheet">
+  <link href="assets/css/booking-summary.css" rel="stylesheet">
+  <link href="assets/css/booking-confirmation.css" rel="stylesheet">
+</head>
+<body>
+<header class="site-header">
+  <nav class="navbar navbar-expand-lg container" aria-label="Main navigation">
+    <a class="navbar-brand brand" href="index.html" aria-label="Aurel home"><span class="brand-mark">A</span><span>AUREL</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="cars.html">Fleet</a></li><li class="nav-item"><a class="nav-link" href="about.html">About</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li></ul>
+      <div class="nav-actions"><label class="language-select"><span class="visually-hidden">Language</span><i class="fa-solid fa-globe" aria-hidden="true"></i><select aria-label="Language"><option>EN</option><option>FR</option><option>IT</option></select></label><a class="btn btn-gold btn-nav" href="booking.html">Book Now <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+    </div>
+  </nav>
+</header>
+<main>
+  <section class="confirmation-page-intro" aria-labelledby="confirmationPageTitle"><div class="container">
+    <nav aria-label="Breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item"><a href="booking.html">Your journey</a></li><li class="breadcrumb-item active" aria-current="page">Confirmation</li></ol></nav>
+    <p class="eyebrow">AUREL RESERVATIONS · STEP 06</p><h1 id="confirmationPageTitle">Booking Details</h1><p class="confirmation-intro-copy">Review the reservation and payment details for this demonstration.</p>
+  </div></section>
+  <section class="confirmation-main"><div class="container">
+    <nav class="booking-progress" aria-label="Booking progress"><ol class="booking-steps"><li class="booking-step is-complete" aria-label="Date/Time &amp; Location, completed"><span class="step-indicator" aria-hidden="true"><span class="step-number">1</span><i class="step-check fa-solid fa-check"></i></span><span class="step-label">Date/Time &amp; Location</span></li><li class="booking-step is-complete" aria-label="Vehicle, completed"><span class="step-indicator" aria-hidden="true"><span class="step-number">2</span><i class="step-check fa-solid fa-check"></i></span><span class="step-label">Vehicle</span></li><li class="booking-step is-complete" aria-label="Extras, completed"><span class="step-indicator" aria-hidden="true"><span class="step-number">3</span><i class="step-check fa-solid fa-check"></i></span><span class="step-label">Extras</span></li><li class="booking-step is-complete" aria-label="Protection Plan, completed"><span class="step-indicator" aria-hidden="true"><span class="step-number">4</span><i class="step-check fa-solid fa-check"></i></span><span class="step-label">Protection Plan</span></li><li class="booking-step is-complete" aria-label="Checkout, completed"><span class="step-indicator" aria-hidden="true"><span class="step-number">5</span><i class="step-check fa-solid fa-check"></i></span><span class="step-label">Checkout</span></li><li class="booking-step is-active" aria-label="Confirmation, current step" aria-current="step"><span class="step-indicator" aria-hidden="true"><span class="step-number">6</span><i class="step-check fa-solid fa-check"></i></span><span class="step-label">Confirmation</span></li></ol></nav>
+    <section class="confirmation-hero" id="confirmationHero" data-reservation-status="new" aria-labelledby="confirmationTitle">
+      <span class="confirmation-icon" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
+      <div class="confirmation-hero-copy"><p class="eyebrow">AUREL RESERVATION SUMMARY</p><h2 id="confirmationTitle">Your booking details are ready</h2><p id="confirmationMessage">Thank you for reviewing your Aurel rental details.</p></div>
+      <div class="confirmation-reference"><span>DEMO REFERENCE</span><strong id="bookingReference">AUREL-DEMO-000001</strong></div>
+      <div class="confirmation-statuses">
+        <div class="status-card"><span>Reservation status</span><strong class="status-badge" id="reservationStatus">New</strong><small id="reservationStatusNote">Awaiting confirmation</small></div>
+        <div class="status-card"><span>Payment status</span><strong class="status-badge" id="paymentStatus">Not required</strong><small id="paymentStatusNote">No advance payment is due in this sample.</small></div>
+      </div>
+      <p class="confirmation-demo-notice"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Static demonstration only. No reservation was created, no payment was processed or verified, and no confirmation email was sent.</p>
+    </section>
+    <div class="confirmation-layout">
+      <div class="confirmation-details-column">
+        <section class="confirmation-card" aria-labelledby="rentalDetailsTitle">
+          <div class="confirmation-card-heading"><span class="confirmation-card-icon"><i class="fa-solid fa-car" aria-hidden="true"></i></span><div><p class="eyebrow">YOUR JOURNEY</p><h2 id="rentalDetailsTitle">Rental Details</h2></div></div>
+          <div class="confirmation-vehicle"><img id="detailVehicleImage" src="" alt="" hidden><div><span id="detailVehicleCategory">VEHICLE TYPE</span><h3 id="detailVehicleName">Vehicle not selected</h3><p id="detailVehicleSpecs">Choose a vehicle to see its details.</p></div></div>
+          <dl class="confirmation-info-list"><div><dt>Pickup location</dt><dd id="detailPickupLocation">—</dd></div><div><dt>Pickup date &amp; time</dt><dd id="detailPickupDate">—</dd></div><div><dt>Return location</dt><dd id="detailReturnLocation">—</dd></div><div><dt>Return date &amp; time</dt><dd id="detailReturnDate">—</dd></div><div><dt>Rental duration</dt><dd id="detailDuration">—</dd></div><div id="deliveryDetailRow" hidden><dt>Delivery / collection</dt><dd id="deliveryDetail">—</dd></div><div id="outOfHoursDetailRow" hidden><dt>Out-of-hours service</dt><dd id="outOfHoursDetail">—</dd></div></dl>
+        </section>
+        <section class="confirmation-card" aria-labelledby="servicesTitle"><div class="confirmation-card-heading"><span class="confirmation-card-icon"><i class="fa-solid fa-suitcase" aria-hidden="true"></i></span><div><p class="eyebrow">ADDED TO YOUR RENTAL</p><h2 id="servicesTitle">Selected Services</h2></div></div>
+          <div class="confirmation-service-group"><h3>Extras</h3><ul id="detailExtras"><li>No extras selected</li></ul></div>
+          <div class="confirmation-service-group"><h3>Protection plan</h3><p id="detailProtection">No additional protection</p></div>
+          <div class="confirmation-service-group voucher-detail" id="voucherDetail" hidden><h3>Voucher</h3><p id="detailVoucher">—</p></div>
+        </section>
+        <section class="confirmation-card" aria-labelledby="customerTitle"><div class="confirmation-card-heading"><span class="confirmation-card-icon"><i class="fa-regular fa-user" aria-hidden="true"></i></span><div><p class="eyebrow">RENTER INFORMATION</p><h2 id="customerTitle">Customer Details</h2></div></div><dl class="confirmation-info-list" id="customerDetails"><div><dt>Name</dt><dd id="customerName">—</dd></div><div><dt>Email</dt><dd id="customerEmail">—</dd></div><div><dt>Phone</dt><dd id="customerPhone">—</dd></div><div id="customerAddressRow" hidden><dt>Billing address</dt><dd id="customerAddress">—</dd></div><div id="customerNotesRow" hidden><dt>Additional information</dt><dd id="customerNotes">—</dd></div></dl></section>
+      </div>
+      <aside class="booking-summary-panel reusable-booking-summary confirmation-summary" aria-labelledby="bookingSummaryTitle">
+        <div class="summary-panel-heading"><div><p class="eyebrow">PRICE BREAKDOWN</p><h2 id="bookingSummaryTitle">Booking Summary</h2></div><i class="fa-regular fa-clipboard" aria-hidden="true"></i></div>
+        <section class="summary-vehicle" aria-label="Selected vehicle"><img id="summaryVehicleImage" src="" alt="" hidden><div><span class="summary-kicker" id="summaryVehicleCategory">VEHICLE TYPE</span><h3 id="summaryVehicleName">Vehicle not selected</h3><p id="summaryVehicleSpecs">Choose a vehicle to see its details.</p></div></section>
+        <dl class="summary-trip-list"><div><dt>Pickup</dt><dd id="summaryPickup">—</dd></div><div><dt>Return</dt><dd id="summaryReturn">—</dd></div><div><dt>Duration</dt><dd id="summaryDuration">—</dd></div></dl>
+        <div class="confirmation-price-lines">
+          <div class="summary-price-line"><span>Vehicle rental <small id="vehicleRateDetail">Selected dates</small></span><strong id="vehicleSubtotal">—</strong></div>
+          <div class="confirmation-price-group"><div class="summary-price-line"><span>Extras</span><strong id="extrasSubtotal">$0.00</strong></div><ul id="summaryExtras" class="summary-extra-list"><li>No extras selected</li></ul></div>
+          <div class="summary-price-line"><span>Protection plan <small id="protectionRateDetail">No additional protection</small></span><strong id="protectionSubtotal">$0.00</strong></div>
+          <div class="summary-price-line conditional-charge" id="voucherRow" hidden><span>Voucher discount <small id="voucherCodeLabel"></small></span><strong id="voucherDiscount">−$0.00</strong></div>
+          <div class="summary-price-line conditional-charge" id="deliveryRow" hidden><span>Delivery and collection</span><strong id="deliverySubtotal">$0.00</strong></div>
+          <div class="summary-price-line conditional-charge" id="outOfHoursRow" hidden><span>Out-of-hours charge</span><strong id="outOfHoursSubtotal">$0.00</strong></div>
+          <div class="confirmation-subtotal"><span>Subtotal before tax</span><strong id="bookingSubtotal">$0.00</strong></div>
+          <div class="summary-price-line"><span>Taxes <small id="taxRateLabel">Sample estimate</small></span><strong id="taxSubtotal">$0.00</strong></div>
+        </div>
+        <div class="confirmation-total"><span>Total booking price</span><strong id="finalTotal">$0.00</strong></div>
+        <div class="confirmation-payment-lines"><div><span>Amount paid</span><strong id="amountPaid">$0.00</strong></div><div><span>Remaining balance</span><strong id="remainingBalance">$0.00</strong></div><div><span>Payment method</span><strong id="paymentMethod">—</strong></div></div>
+        <p class="summary-exclusion-note">Illustrative totals only. Final charges are determined by the rental provider.</p>
+      </aside>
+    </div>
+    <div class="confirmation-actions"><a class="btn btn-outline-gold" href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Return to Homepage</a><a class="btn btn-gold" href="contact.html"><i class="fa-regular fa-envelope" aria-hidden="true"></i> Contact Concierge</a></div>
+  </div></section>
+</main>
+<footer class="site-footer" id="siteFooter"><div class="container"><div class="row gy-5 footer-main"><div class="col-lg-4"><a class="navbar-brand brand" href="index.html"><span class="brand-mark">A</span><span>AUREL</span></a><p class="footer-description">A considered collection of remarkable cars, and a more personal way to travel.</p><div class="social-links"><a href="https://instagram.com" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="https://facebook.com" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="https://linkedin.com" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></div></div><div class="col-6 col-lg-2 offset-lg-1"><h3>Explore</h3><a href="index.html">Home</a><a href="cars.html">Our fleet</a><a href="about.html">About Aurel</a><a href="contact.html">Contact</a></div><div class="col-6 col-lg-2"><h3>Information</h3><a href="content.html#content-start">Terms &amp; Conditions</a><a href="content.html#content-start">Privacy Policy</a></div><div class="col-lg-3"><h3>Speak with us</h3><a href="mailto:concierge@aurel.example">concierge@aurel.example</a><a href="tel:+18005550188">+1 800 555 0188</a><p class="footer-hours">Concierge available daily<br>08:00 — 20:00</p></div></div><div class="footer-bottom"><span>© <span id="currentYear">2026</span> Aurel Motor Co. All rights reserved.</span><span>Crafted for the journey.</span></div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="assets/js/fleet-data.js"></script><script src="assets/js/booking-extras-data.js"></script><script src="assets/js/booking-protection-data.js"></script><script src="assets/js/booking-checkout-data.js"></script><script src="assets/js/booking-confirmation-data.js"></script><script src="assets/js/booking-confirmation.js"></script>
+</body>
+</html>
