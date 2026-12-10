@@ -1,0 +1,122 @@
+/* Travel Cars listing: every selector is scoped to this page. */
+body.travel-cars-page{--forest:#214e3d;--forest-deep:#173a2e;--orange:#e88b45;--orange-dark:#d47736;--cream:#f7f5ed;--paper:#fffdf8;--ink:#26332d;--muted:#68766d;--line:#e7e5dc;background:var(--paper);color:var(--ink);font-size:16px;line-height:1.6}
+.travel-cars-page .nav-link.active{color:var(--forest)!important;position:relative}
+.travel-cars-page .nav-link.active:after{content:"";position:absolute;left:.65rem;right:.65rem;bottom:5px;height:2px;border-radius:2px;background:var(--orange)}
+.travel-cars-page .cars-banner{position:relative;min-height:286px;display:flex;align-items:center;overflow:hidden;color:#fff;background:#173f35 url("../images/hero-adventure.png") 72% 57%/cover no-repeat}
+.travel-cars-page .cars-banner-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,49,40,.95) 0%,rgba(16,49,40,.83) 38%,rgba(16,49,40,.34) 72%,rgba(16,49,40,.16) 100%),linear-gradient(0deg,rgba(16,49,40,.2),transparent 70%)}
+.travel-cars-page .cars-banner-content{position:relative;z-index:1;padding-top:34px;padding-bottom:38px}
+.travel-cars-page .cars-banner .breadcrumb{margin:0 0 20px;--bs-breadcrumb-divider:"/";font-size:14px;line-height:1.5}
+.travel-cars-page .cars-banner .breadcrumb-item+.breadcrumb-item:before{color:rgba(255,255,255,.6)}
+.travel-cars-page .cars-banner .breadcrumb a{color:rgba(255,255,255,.78);text-decoration:none}
+.travel-cars-page .cars-banner .breadcrumb .active{color:#fff}
+.travel-cars-page .cars-banner .eyebrow{margin-bottom:10px;color:#f4dcc3}
+.travel-cars-page .cars-banner h1{margin:0 0 10px;color:#fff;font:800 clamp(42px,4.6vw,56px)/1.1 var(--heading);letter-spacing:-2.5px}
+.travel-cars-page .cars-banner-content>p:last-child{max-width:620px;margin:0;color:rgba(255,255,255,.9);font-size:18px;line-height:1.6}
+.travel-cars-page .cars-listing-section{padding:56px 0 78px;background:var(--paper)}
+.travel-cars-page .listing-toolbar-top{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}
+.travel-cars-page .listing-toolbar-top .eyebrow,.travel-cars-page .filters-heading .eyebrow{margin-bottom:7px}
+.travel-cars-page .listing-toolbar-top h2{margin:0;color:var(--forest);font:700 26px/1.3 var(--heading);letter-spacing:-.7px}
+.travel-cars-page .cars-listing-layout{display:grid;grid-template-columns:minmax(220px,1fr) minmax(0,3fr);align-items:start;gap:28px}
+.travel-cars-page .fleet-filters{position:sticky;top:104px;padding:23px 22px 25px;border:1px solid var(--line);border-radius:8px;background:#fff;box-shadow:0 8px 28px rgba(31,55,44,.045)}
+.travel-cars-page .filters-heading{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:17px}
+.travel-cars-page .filters-heading h2{margin:0;color:var(--forest);font:700 20px/1.35 var(--heading)}
+.travel-cars-page .clear-filters{padding:4px 0;border:0;background:transparent;color:#8a5a35;font:600 15px/1.4 var(--body);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.travel-cars-page .filter-group{min-width:0;margin:0;padding:16px 0;border:0;border-top:1px solid #eeede7}
+.travel-cars-page .filter-group legend,.travel-cars-page .filter-label{display:block;float:none;width:100%;margin:0 0 11px;padding:0;color:var(--ink);font:700 18px/1.4 var(--heading)}
+.travel-cars-page .filter-label{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.travel-cars-page .filter-label strong{color:var(--forest);font:700 14px/1.4 var(--body)}
+.travel-cars-page .check-list{display:grid;grid-template-columns:1fr 1fr;gap:9px 8px}
+.travel-cars-page .check-list label{display:flex;align-items:center;gap:8px;min-width:0;color:#59675f;font-size:14px;line-height:1.4;cursor:pointer}
+.travel-cars-page .check-list input{width:16px;height:16px;flex:0 0 16px;margin:0;accent-color:var(--forest)}
+.travel-cars-page .filter-group .form-select,.travel-cars-page .sort-control .form-select{min-height:48px;border-color:#dfe4dc;border-radius:5px;background-color:#fff;color:var(--ink);font:500 15px/1.4 var(--body);box-shadow:none}
+.travel-cars-page .filter-group .form-select:focus,.travel-cars-page .sort-control .form-select:focus{border-color:var(--forest);box-shadow:0 0 0 3px rgba(33,78,61,.1)}
+.travel-cars-page .filter-group .form-range{height:20px;margin:2px 0 3px;accent-color:var(--forest)}
+.travel-cars-page .range-limits{display:flex;justify-content:space-between;color:#78837c;font-size:13px;line-height:1.4}
+.travel-cars-page .filter-mobile-toggle{display:none}
+.travel-cars-page .cars-results-column{min-width:0}
+.travel-cars-page .results-toolbar{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:19px;padding:0 0 15px;border-bottom:1px solid var(--line)}
+.travel-cars-page .results-toolbar h2{margin:0;color:var(--forest);font:700 23px/1.35 var(--heading);letter-spacing:-.5px}
+.travel-cars-page .results-toolbar p{margin:3px 0 0;color:#718077;font-size:14px;line-height:1.5}
+.travel-cars-page .sort-control{display:flex;align-items:center;gap:9px;color:#657269;font-size:14px;white-space:nowrap}
+.travel-cars-page .sort-control .form-select{width:190px;padding-top:10px;padding-bottom:10px}
+.travel-cars-page .cars-results-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:21px}
+.travel-cars-page .travel-car-card{height:100%;overflow:hidden;border:1px solid var(--line);border-radius:8px;background:#fff;box-shadow:0 7px 24px rgba(31,55,44,.05);transition:transform .2s ease,box-shadow .2s ease}
+.travel-cars-page .travel-car-card:hover{transform:translateY(-3px);box-shadow:0 13px 30px rgba(31,55,44,.11)}
+.travel-cars-page .travel-car-photo{position:relative;overflow:hidden;aspect-ratio:16/10;background:#e8ebe5}
+.travel-cars-page .travel-car-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.travel-cars-page .vehicle-type-badge{position:absolute;top:12px;left:12px;padding:6px 9px;border-radius:3px;background:var(--forest);color:#fff;font-size:11px;font-weight:700;line-height:1.35;letter-spacing:.45px}
+.travel-cars-page .travel-car-body{padding:18px 17px 16px}
+.travel-cars-page .travel-car-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.travel-cars-page .travel-car-heading h3{margin:0 0 4px;color:var(--forest);font:700 22px/1.3 var(--heading);letter-spacing:-.45px}
+.travel-cars-page .travel-car-heading p{margin:0;color:#718077;font-size:15px;line-height:1.5}
+.travel-cars-page .travel-car-price{flex:0 0 auto;color:var(--forest);text-align:right;white-space:nowrap}
+.travel-cars-page .travel-car-price strong{display:block;font:800 24px/1.15 var(--heading)}
+.travel-cars-page .travel-car-price small{font:500 13px/1.4 var(--body);color:#718077}
+.travel-cars-page .travel-car-specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:15px 0 14px;padding:12px 0;border-top:1px solid #eeede7;border-bottom:1px solid #eeede7}
+.travel-cars-page .travel-car-specs span{display:flex;align-items:center;gap:6px;min-width:0;color:#5f6d64;font-size:14px;line-height:1.4;white-space:nowrap}
+.travel-cars-page .travel-car-specs i{color:#71906e;font-size:13px}
+.travel-cars-page .travel-car-actions{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.travel-cars-page .travel-car-actions a{font:700 14px/1.4 var(--heading);text-decoration:none}
+.travel-cars-page .travel-car-details{color:#68766d}
+.travel-cars-page .travel-car-details i{margin-left:4px;color:var(--orange)}
+.travel-cars-page .travel-car-choose{display:inline-flex;align-items:center;gap:6px;padding:8px 10px;border-radius:4px;background:var(--orange);color:#fff}
+.travel-cars-page .travel-car-choose:hover{background:var(--orange-dark);color:#fff}
+.travel-cars-page .empty-results{padding:64px 20px;text-align:center;border:1px dashed #cdd6ca;border-radius:8px;background:#fff}
+.travel-cars-page .empty-results[hidden]{display:none}
+.travel-cars-page .empty-results-icon{display:grid;place-items:center;width:58px;height:58px;margin:0 auto 15px;border-radius:50%;background:#edf1e8;color:var(--forest);font-size:23px}
+.travel-cars-page .empty-results h3{margin:0 0 7px;color:var(--forest);font:700 21px/1.35 var(--heading)}
+.travel-cars-page .empty-results p{max-width:440px;margin:0 auto 18px;color:#718077;font-size:16px;line-height:1.6}
+.travel-cars-page .cars-pagination{margin-top:27px}
+.travel-cars-page .cars-pagination:empty{display:none}
+.travel-cars-page .pagination{gap:6px}
+.travel-cars-page .page-link{min-width:42px;min-height:42px;display:grid;place-items:center;border:1px solid #dfe4dc;border-radius:5px!important;color:var(--forest);font:600 14px/1 var(--body);box-shadow:none}
+.travel-cars-page .page-item.active .page-link{border-color:var(--forest);background:var(--forest);color:#fff}
+.travel-cars-page .page-item.disabled .page-link{color:#9ca59e;background:#f6f6f2}
+.travel-cars-page .listing-note{display:flex;justify-content:center;align-items:center;gap:8px;margin:22px 0 0;color:#77837a;font-size:14px;line-height:1.5;text-align:center}
+.travel-cars-page .listing-note i{color:#72916d}
+.travel-cars-page .cars-cta-section{padding:8px 0 82px;background:var(--paper)}
+.travel-cars-page .cars-cta{position:relative;overflow:hidden;min-height:245px;padding:39px 48px;border-radius:8px;background:linear-gradient(90deg,rgba(24,67,52,.97),rgba(24,67,52,.89) 55%,rgba(24,67,52,.68)),url("../images/hero-adventure.png") center 57%/cover;color:#fff}
+.travel-cars-page .cars-cta .eyebrow{margin-bottom:10px;color:#f4dcc3}
+.travel-cars-page .cars-cta h2{margin:0 0 10px;font:800 38px/1.18 var(--heading);letter-spacing:-1.5px}
+.travel-cars-page .cars-cta h2 em{color:#f0a06d;font-style:normal}
+.travel-cars-page .cars-cta p{margin:0 0 17px;color:rgba(255,255,255,.84);font-size:16px}
+.travel-cars-page .cars-cta .btn{min-height:48px;font:700 15px/1.4 var(--heading)}
+.travel-cars-page .cars-cta-route{position:absolute;right:10%;bottom:-18px;color:rgba(255,255,255,.16);font-size:126px;transform:rotate(-16deg);pointer-events:none}
+.travel-cars-page .site-footer{color:var(--forest)}
+.travel-cars-page .footer-main h4{color:var(--forest)}
+.travel-cars-page .footer-bottom{color:#65736a}
+@media(max-width:1199.98px){.travel-cars-page .cars-listing-layout{grid-template-columns:minmax(205px,1fr) minmax(0,3fr);gap:22px}.travel-cars-page .cars-results-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:991.98px){.travel-cars-page .cars-listing-layout{grid-template-columns:1fr;gap:25px}.travel-cars-page .fleet-filters{position:static;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:0 20px}.travel-cars-page .filters-heading{grid-column:1/-1}.travel-cars-page .filter-group{padding:13px 0}.travel-cars-page .cars-results-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.travel-cars-page .cars-banner{min-height:270px}}
+.travel-cars-page .filter-mobile-toggle{font-size:15px}
+@media(max-width:767.98px){.travel-cars-page .cars-banner{min-height:260px;background-position:68% center}.travel-cars-page .cars-banner-content{padding-top:26px;padding-bottom:30px}.travel-cars-page .cars-banner h1{font-size:42px;letter-spacing:-1.8px}.travel-cars-page .cars-banner-content>p:last-child{font-size:16px;max-width:440px}.travel-cars-page .cars-listing-section{padding:42px 0 60px}.travel-cars-page .listing-toolbar-top{align-items:center;margin-bottom:18px}.travel-cars-page .listing-toolbar-top h2{font-size:21px}.travel-cars-page .filter-mobile-toggle{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:9px 13px;border:1px solid #dfe4dc;border-radius:5px;background:#fff;color:var(--forest);font:700 15px/1.4 var(--heading)}.travel-cars-page .filter-mobile-toggle[aria-expanded="true"]{border-color:var(--forest);background:#f3f6f1}.travel-cars-page .filter-count-badge{display:grid;place-items:center;min-width:21px;height:21px;padding:0 5px;border-radius:50%;background:var(--orange);color:white;font-size:11px}.travel-cars-page .fleet-filters{display:none;grid-template-columns:repeat(2,minmax(0,1fr));padding:17px;margin-bottom:3px}.travel-cars-page .cars-listing-layout.filters-open .fleet-filters{display:grid}.travel-cars-page .filters-heading{align-items:start}.travel-cars-page .filter-group{padding:12px 0}.travel-cars-page .check-list{grid-template-columns:1fr 1fr}.travel-cars-page .results-toolbar{align-items:flex-end}.travel-cars-page .results-toolbar h2{font-size:20px}.travel-cars-page .sort-control{gap:6px;font-size:13px}.travel-cars-page .sort-control .form-select{width:150px;min-height:44px;font-size:14px}.travel-cars-page .cars-results-grid{gap:16px}.travel-cars-page .travel-car-body{padding:17px 15px 15px}.travel-cars-page .travel-car-heading h3{font-size:22px}.travel-cars-page .travel-car-specs span{font-size:14px;gap:5px}.travel-cars-page .cars-cta{padding:33px 27px;min-height:250px}.travel-cars-page .cars-cta h2{font-size:32px}.travel-cars-page .cars-cta-route{right:5%;font-size:96px}.travel-cars-page .cars-cta-section{padding-bottom:60px}}
+@media(max-width:575.98px){.travel-cars-page .cars-banner{min-height:250px;background-position:65% center}.travel-cars-page .cars-banner h1{font-size:36px;letter-spacing:-1.3px}.travel-cars-page .cars-banner .breadcrumb{margin-bottom:14px}.travel-cars-page .listing-toolbar-top h2{font-size:19px;max-width:255px}.travel-cars-page .fleet-filters{grid-template-columns:1fr}.travel-cars-page .filters-heading{grid-column:1}.travel-cars-page .results-toolbar{align-items:flex-start;flex-direction:column}.travel-cars-page .sort-control{width:100%;justify-content:space-between}.travel-cars-page .sort-control .form-select{width:min(62%,240px)}.travel-cars-page .cars-results-grid{grid-template-columns:1fr;gap:16px}.travel-cars-page .travel-car-photo{aspect-ratio:16/9}.travel-cars-page .travel-car-body{padding:18px}.travel-cars-page .travel-car-heading h3{font-size:22px}.travel-cars-page .travel-car-specs span{font-size:14px}.travel-cars-page .travel-car-actions a{font-size:15px}.travel-cars-page .cars-cta{padding:29px 22px}.travel-cars-page .cars-cta-route{right:-3%;font-size:85px}}
+@media(min-width:576px) and (max-width:767.98px){.travel-cars-page .travel-car-photo{aspect-ratio:16/10}}
+
+/* Keep card content aligned across different vehicle names. */
+.travel-cars-page .cars-results-grid{align-items:stretch}
+.travel-cars-page .travel-car-card{display:flex;flex-direction:column}
+.travel-cars-page .travel-car-body{display:flex;flex:1;flex-direction:column}
+.travel-cars-page .travel-car-heading{min-height:108px}
+.travel-cars-page .travel-car-heading>div{display:flex;min-width:0;flex-direction:column}
+.travel-cars-page .travel-car-heading h3{display:-webkit-box;min-height:2.6em;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+.travel-cars-page .travel-car-heading p{display:-webkit-box;min-height:3em;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+.travel-cars-page .travel-car-specs{margin-top:0}
+.travel-cars-page .travel-car-actions{min-height:40px;margin-top:auto}
+.travel-cars-page .travel-car-choose{min-height:40px;align-items:center}
+.travel-cars-page .check-list label{font-size:15px;line-height:1.5}
+.travel-cars-page .check-list input{accent-color:var(--forest)!important}
+.travel-cars-page .filter-group .form-select option:checked{background:#eaf0e8;color:var(--forest)}
+.travel-cars-page .travel-car-actions a{font-size:15px}
+
+/* Use the Travel forest green for the range track and thumb in Chromium and Firefox. */
+.travel-cars-page .filter-group .form-range{-webkit-appearance:none;appearance:none;height:22px;padding:0;background:transparent;cursor:pointer;accent-color:var(--forest)}
+.travel-cars-page .filter-group .form-range:focus{outline:none}
+.travel-cars-page .filter-group .form-range:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 4px rgba(33,78,61,.16)}
+.travel-cars-page .filter-group .form-range::-webkit-slider-runnable-track{height:6px;border-radius:999px;background:linear-gradient(90deg,var(--forest) 0 var(--range-progress,100%),#dfe5dc var(--range-progress,100%) 100%)}
+.travel-cars-page .filter-group .form-range::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;margin-top:-6px;border:3px solid var(--cream);border-radius:50%;background:var(--forest);box-shadow:0 0 0 1px var(--forest)}
+.travel-cars-page .filter-group .form-range::-moz-range-track{height:6px;border-radius:999px;background:#dfe5dc}
+.travel-cars-page .filter-group .form-range::-moz-range-progress{height:6px;border-radius:999px;background:var(--forest)}
+.travel-cars-page .filter-group .form-range::-moz-range-thumb{width:13px;height:13px;border:3px solid var(--cream);border-radius:50%;background:var(--forest);box-shadow:0 0 0 1px var(--forest)}
+.travel-cars-page .filter-group .form-select:focus,.travel-cars-page .sort-control .form-select:focus{border-color:var(--forest);box-shadow:0 0 0 3px rgba(33,78,61,.12)}
+@media(max-width:767.98px){.travel-cars-page .travel-car-heading{min-height:108px}.travel-cars-page .travel-car-heading h3{font-size:22px}.travel-cars-page .travel-car-actions{min-height:42px}}
+@media(max-width:575.98px){.travel-cars-page .travel-car-heading{min-height:86px}.travel-cars-page .travel-car-heading p{min-height:1.5em;-webkit-line-clamp:1}}

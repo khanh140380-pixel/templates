@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#214e3d">
+  <meta name="description" content="Choose your pickup and return details to begin your next Roam Rentals adventure.">
+  <title>Book your trip — Roam Rentals</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/booking.css" rel="stylesheet">
+</head>
+<body class="travel-booking-page">
+<header class="site-header">
+  <nav class="navbar navbar-expand-lg container py-3" aria-label="Main navigation">
+    <a class="navbar-brand brand" href="index.html" aria-label="Roam Rentals home"><span class="brand-mark"><i class="fa-solid fa-compass" aria-hidden="true"></i></span> roam<span class="brand-dot">.</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto gap-lg-4">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="cars.html">Our fleet</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#why-us">Why Roam</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#how-it-works">How it works</a></li>
+      </ul>
+      <a class="nav-phone d-none d-lg-flex" href="tel:+18005550142"><i class="fa-solid fa-phone" aria-hidden="true"></i><span><small>Need a hand?</small><strong>+1 (800) 555-0142</strong></span></a>
+      <a class="btn btn-forest nav-cta" href="index.html#booking">Book a car <i class="fa-solid fa-arrow-right ms-2" aria-hidden="true"></i></a>
+    </div>
+  </nav>
+</header>
+<main>
+  <section class="travel-booking-intro" aria-labelledby="bookingPageTitle">
+    <div class="container">
+      <span class="eyebrow">LET THE ADVENTURE BEGIN</span>
+      <h1 id="bookingPageTitle">Every journey starts somewhere.</h1>
+      <p>Choose where and when you'd like to hit the road.</p>
+    </div>
+  </section>
+  <section class="travel-booking-main" aria-label="Booking details">
+    <div class="container">
+      <nav class="booking-progress" aria-label="Booking progress">
+        <ol class="booking-progress-list">
+          <li class="booking-progress-step is-active" aria-current="step"><span class="booking-progress-marker">1</span><span class="booking-progress-label">Date &amp; Location</span></li>
+          <li class="booking-progress-step"><span class="booking-progress-marker">2</span><span class="booking-progress-label">Vehicle</span></li>
+          <li class="booking-progress-step"><span class="booking-progress-marker">3</span><span class="booking-progress-label">Extras</span></li>
+          <li class="booking-progress-step"><span class="booking-progress-marker">4</span><span class="booking-progress-label">Protection Plan</span></li>
+          <li class="booking-progress-step"><span class="booking-progress-marker">5</span><span class="booking-progress-label">Checkout</span></li>
+          <li class="booking-progress-step"><span class="booking-progress-marker">6</span><span class="booking-progress-label">Confirmation</span></li>
+        </ol>
+      </nav>
+      <form class="booking-details-panel" id="travelBookingForm" novalidate>
+        <div class="booking-panel-heading">
+          <span class="booking-panel-icon" aria-hidden="true"><i class="fa-solid fa-route"></i></span>
+          <div><span class="booking-panel-kicker">YOUR TRIP DETAILS</span><h2>Where are we taking you?</h2><p>Choose a pickup and return point, then set your travel dates.</p></div>
+        </div>
+        <div class="booking-group-grid">
+          <fieldset class="booking-location-group">
+            <legend><span class="booking-group-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>Pick-up details</legend>
+            <div class="booking-fields-grid">
+              <div class="booking-field booking-field-wide"><label for="pickupLocation">Pickup location</label><div class="booking-control"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><input id="pickupLocation" name="pickupLocation" type="text" placeholder="City, airport, or address" autocomplete="address-level2" required></div><small class="booking-field-error" data-error-for="pickupLocation"></small></div>
+              <div class="booking-field"><label for="pickupDate">Pickup date</label><div class="booking-control"><i class="fa-regular fa-calendar" aria-hidden="true"></i><input id="pickupDate" name="pickupDate" type="date" required></div><small class="booking-field-error" data-error-for="pickupDate"></small></div>
+              <div class="booking-field"><label for="pickupTime">Pickup time</label><div class="booking-control"><i class="fa-regular fa-clock" aria-hidden="true"></i><input id="pickupTime" name="pickupTime" type="time" required></div><small class="booking-field-error" data-error-for="pickupTime"></small></div>
+            </div>
+          </fieldset>
+          <fieldset class="booking-location-group return-group">
+            <legend><span class="booking-group-icon"><i class="fa-solid fa-flag-checkered" aria-hidden="true"></i></span>Return details</legend>
+            <div class="booking-fields-grid">
+              <div class="booking-field booking-field-wide"><label for="returnLocation">Return location <span class="booking-optional">Optional</span></label><div class="booking-control"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><input id="returnLocation" name="returnLocation" type="text" placeholder="Same as pickup if left blank" autocomplete="address-level2"></div><small class="booking-field-hint">Leave blank to return to your pickup location.</small></div>
+              <div class="booking-field"><label for="returnDate">Return date</label><div class="booking-control"><i class="fa-regular fa-calendar-check" aria-hidden="true"></i><input id="returnDate" name="returnDate" type="date" required></div><small class="booking-field-error" data-error-for="returnDate"></small></div>
+              <div class="booking-field"><label for="returnTime">Return time</label><div class="booking-control"><i class="fa-regular fa-clock" aria-hidden="true"></i><input id="returnTime" name="returnTime" type="time" required></div><small class="booking-field-error" data-error-for="returnTime"></small></div>
+            </div>
+          </fieldset>
+        </div>
+        <div class="booking-form-feedback" id="bookingFeedback" role="status" aria-live="polite"></div>
+        <div class="booking-panel-actions"><a class="booking-back-link" href="index.html#booking"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to trip search</a><button class="btn btn-orange booking-continue" type="submit">Continue to vehicles <i class="fa-solid fa-arrow-right ms-2" aria-hidden="true"></i></button></div>
+      </form>
+      <p class="booking-reassurance"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> No payment required to continue</p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="container"><div class="row gy-4 footer-main">
+  <div class="col-lg-4"><a class="brand footer-brand" href="index.html"><span class="brand-mark"><i class="fa-solid fa-compass" aria-hidden="true"></i></span> roam<span class="brand-dot">.</span></a><p>Good cars for the long way round.<br>Go find your somewhere.</p><div class="socials"><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a></div></div>
+  <div class="col-6 col-lg-2"><h4>Explore</h4><a href="index.html">Home</a><a href="cars.html">Our fleet</a><a href="index.html#why-us">Why Roam</a><a href="index.html#how-it-works">How it works</a></div>
+  <div class="col-6 col-lg-2"><h4>Good to know</h4><a href="#">Rental FAQs</a><a href="#">Driver requirements</a><a href="#">Roadside help</a></div>
+  <div class="col-lg-4 footer-contact"><h4>Need a co-pilot?</h4><p>We’re here, day or night.</p><a href="tel:+18005550142"><i class="fa-solid fa-phone" aria-hidden="true"></i> +1 (800) 555-0142</a><a href="mailto:hello@roam.rentals"><i class="fa-regular fa-envelope" aria-hidden="true"></i> hello@roam.rentals</a></div>
+</div><div class="footer-bottom"><span>© <span id="currentYear">2026</span> Roam Rentals. Go make a memory.</span><div><a href="#">Privacy</a><a href="#">Terms</a></div><span class="footer-made">Made for the long way round <i class="fa-solid fa-heart" aria-hidden="true"></i></span></div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/booking.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+{
+  "_schemaNote": "Schema mapping is for Codex. Map these fields to the existing application schema during import; this file contains no database IDs.",
+  "locations": [
+    {
+      "code": "SFO",
+      "name": "San Francisco International Airport",
+      "address": "780 N McDonnell Road",
+      "city": "San Francisco",
+      "state": "California",
+      "postalCode": "94128",
+      "country": "United States",
+      "phone": "+1 650-555-0101",
+      "email": "sfo@example.com",
+      "openingTime": "07:00",
+      "closingTime": "22:00",
+      "timezone": "America/Los_Angeles",
+      "latitude": 37.6213,
+      "longitude": -122.3790,
+      "status": "active",
+      "description": "Conveniently located at San Francisco International Airport, this rental location provides easy access to San Francisco and the surrounding Bay Area. Pick up your vehicle after arrival and begin your trip with a smooth, flexible start."
+    },
+    {
+      "code": "OAK",
+      "name": "Oakland International Airport",
+      "address": "7600 Earhart Road",
+      "city": "Oakland",
+      "state": "California",
+      "postalCode": "94621",
+      "country": "United States",
+      "phone": "+1 510-555-0102",
+      "email": "oak@example.com",
+      "openingTime": "07:00",
+      "closingTime": "22:00",
+      "timezone": "America/Los_Angeles",
+      "latitude": 37.7126,
+      "longitude": -122.2197,
+      "status": "active",
+      "description": "Located near Oakland International Airport, this rental location offers a convenient starting point for exploring Oakland, the East Bay, and the wider San Francisco Bay Area. Collect your vehicle nearby and travel on your own schedule."
+    }
+  ]
+}

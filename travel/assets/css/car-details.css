@@ -1,0 +1,117 @@
+/* Page-specific styles for Travel Car Details. */
+body.travel-details-page{background:#fffdf8;color:#26332d}
+.travel-details-page .details-breadcrumb-wrap{padding-top:24px}
+.travel-details-page .breadcrumb{margin:0;color:#77817a;font-size:14px}
+.travel-details-page .breadcrumb a{color:#536d5f;text-decoration:none}
+.travel-details-page .breadcrumb-item.active{color:#26332d}
+.travel-details-page .vehicle-intro{display:flex;justify-content:space-between;align-items:end;gap:28px;padding-top:22px;padding-bottom:32px}
+.travel-details-page .vehicle-intro .eyebrow,.travel-details-page .details-block .eyebrow,.travel-details-page .booking-card .eyebrow,.travel-details-page .related-heading .eyebrow{font-size:12px;letter-spacing:1.5px;color:#66866b;margin-bottom:10px}
+.travel-details-page .vehicle-intro h1{font:800 clamp(38px,4vw,52px)/1.12 'Plus Jakarta Sans',sans-serif;letter-spacing:-2px;color:#214e3d;margin:0 0 9px}
+.travel-details-page .vehicle-intro p{font-size:17px;line-height:1.6;color:#647068;margin:0}
+.travel-details-page .details-layout{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(310px,1fr);gap:36px;align-items:start;padding-bottom:82px}
+.travel-details-page .vehicle-information{min-width:0}
+.travel-details-page .vehicle-gallery{display:grid;grid-template-columns:minmax(0,1fr) 100px;gap:12px}
+.travel-details-page .gallery-main{position:relative;display:block;width:100%;min-width:0;height:450px;padding:0;border:0;border-radius:9px;overflow:hidden;background:#e5e9e1;cursor:zoom-in}
+.travel-details-page .gallery-main img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.travel-details-page .gallery-expand{position:absolute;right:16px;bottom:16px;padding:10px 13px;border-radius:5px;background:rgba(255,253,248,.94);color:#214e3d;font-size:14px;font-weight:700}
+.travel-details-page .gallery-expand i{margin-right:7px;color:#e88b45}
+.travel-details-page .gallery-thumbnails{display:flex;flex-direction:column;gap:12px}
+.travel-details-page .gallery-thumb{height:calc((450px - 36px)/4);padding:0;border:2px solid transparent;border-radius:6px;overflow:hidden;background:#e5e9e1;cursor:pointer}
+.travel-details-page .gallery-thumb.is-active{border-color:#214e3d;box-shadow:0 0 0 2px rgba(33,78,61,.14)}
+.travel-details-page .gallery-thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.travel-details-page .details-block{padding-top:38px}
+.travel-details-page .details-section-heading{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:22px}
+.travel-details-page .details-block h2,.travel-details-page .related-heading h2{font:700 clamp(26px,3vw,34px)/1.2 'Plus Jakarta Sans',sans-serif;letter-spacing:-1px;color:#214e3d;margin:0}
+.travel-details-page .vehicle-category-pill{padding:7px 12px;border-radius:99px;background:#eaf0e7;color:#214e3d;font-size:13px;font-weight:700}
+.travel-details-page .spec-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #e6e5dc;border-left:1px solid #e6e5dc;border-radius:7px;overflow:hidden}
+.travel-details-page .spec-item{display:flex;align-items:center;gap:12px;min-height:82px;padding:16px;border-right:1px solid #e6e5dc;border-bottom:1px solid #e6e5dc;background:#fff}
+.travel-details-page .spec-item>i{width:19px;color:#d98242;font-size:17px;text-align:center}
+.travel-details-page .spec-item>span{display:flex;flex-direction:column;gap:3px}
+.travel-details-page .spec-item small{font-size:13px;line-height:1.4;color:#77817a}
+.travel-details-page .spec-item strong{font-size:15px;line-height:1.4;color:#26332d}
+.travel-details-page .about-block p{max-width:760px;margin:17px 0 0;color:#59665e;font-size:16px;line-height:1.75}
+.travel-details-page .equipment-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 22px;padding:22px 0 0;margin:0;list-style:none}
+.travel-details-page .equipment-list li{font-size:15px;color:#46574d}
+.travel-details-page .equipment-list i{margin-right:8px;color:#66866b}
+.travel-details-page .booking-card{position:sticky;top:104px;padding:27px;border:1px solid #e5e3d9;border-radius:9px;background:#fff;box-shadow:0 12px 34px rgba(36,52,46,.08)}
+.travel-details-page .booking-card-top{padding-bottom:18px;margin-bottom:20px;border-bottom:1px solid #e9e7df}
+.travel-details-page .booking-card-top h2{font:700 25px/1.25 'Plus Jakarta Sans',sans-serif;color:#214e3d;margin:0 0 13px}
+.travel-details-page .booking-price{color:#214e3d}
+.travel-details-page .booking-price strong{font:800 30px/1.15 'Plus Jakarta Sans',sans-serif}
+.travel-details-page .booking-price span{font-size:14px;color:#78827b}
+.travel-details-page .booking-field{margin-bottom:15px}
+.travel-details-page .booking-field label{display:block;margin-bottom:6px;color:#46574d;font-size:14px;font-weight:700}
+.travel-details-page .booking-field label span{float:right;color:#89918b;font-size:12px;font-weight:500}
+.travel-details-page .booking-field input{display:block;width:100%;height:48px;padding:0 11px;border:1px solid #d9ded6;border-radius:5px;background:#fff;color:#26332d;font:15px 'DM Sans',sans-serif;outline:none}
+.travel-details-page .booking-field input:focus{border-color:#66866b;box-shadow:0 0 0 3px rgba(102,134,107,.15)}
+.travel-details-page .booking-field input::placeholder{color:#97a099}
+.travel-details-page .booking-date-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
+.travel-details-page .booking-submit{width:100%;height:50px;margin-top:2px;background:#214e3d;border:0;border-radius:5px;color:#fff;font:700 15px 'Plus Jakarta Sans',sans-serif}
+.travel-details-page .booking-submit:hover{background:#173a2e;color:#fff}
+.travel-details-page .booking-feedback{min-height:0;margin:0;color:#a14534;font-size:14px;line-height:1.5}
+.travel-details-page .booking-feedback:not(:empty){margin-top:12px}
+.travel-details-page .booking-feedback a{color:#214e3d;font-weight:700}
+.travel-details-page .booking-fineprint{margin:14px 0 0;color:#758078;font-size:13px;text-align:center}
+.travel-details-page .booking-fineprint i{margin-right:5px;color:#66866b}
+.travel-details-page .related-section{padding:70px 0 82px;background:#f7f5ed}
+.travel-details-page .related-heading{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:27px}
+.travel-details-page .related-heading h2{font-size:36px}
+.travel-details-page .related-all-link{color:#214e3d;font:700 15px 'Plus Jakarta Sans',sans-serif;text-decoration:none;white-space:nowrap}
+.travel-details-page .related-all-link i{margin-left:7px;color:#e88b45}
+.travel-details-page .related-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.travel-details-page .travel-car-card{height:100%;display:flex;flex-direction:column}
+.travel-details-page .travel-car-photo{aspect-ratio:16/10;height:auto;flex:none}
+.travel-details-page .travel-car-photo img{width:100%;height:100%;object-fit:cover}
+.travel-details-page .travel-car-body{display:flex;flex:1;flex-direction:column}
+.travel-details-page .travel-car-heading{min-height:92px}
+.travel-details-page .travel-car-actions{margin-top:auto}
+.travel-details-page .photo-preview{position:fixed;inset:0;margin:auto;padding:54px 58px 24px;width:min(1100px,94vw);height:min(760px,92vh);max-width:none;max-height:none;border:0;border-radius:8px;background:#14241d;overflow:hidden}
+.travel-details-page .photo-preview::backdrop{background:rgba(9,18,13,.88)}
+.travel-details-page .photo-preview>img{display:block;width:100%;height:100%;object-fit:contain}
+.travel-details-page .preview-toolbar{position:absolute;left:18px;right:18px;top:13px;display:flex;justify-content:space-between;align-items:center;color:#fff;font-size:14px}
+.travel-details-page .preview-toolbar button{width:34px;height:34px;border:0;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font-size:17px}
+.travel-details-page .preview-nav{position:absolute;top:50%;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;transform:translateY(-50%)}
+.travel-details-page .preview-prev{left:12px}.travel-details-page .preview-next{right:12px}
+@media(max-width:991.98px){
+ .travel-details-page .details-layout{grid-template-columns:minmax(0,1.25fr) minmax(290px,.9fr);gap:24px}
+ .travel-details-page .gallery-main{height:360px}.travel-details-page .gallery-thumb{height:calc((360px - 36px)/4)}
+ .travel-details-page .booking-card{top:92px;padding:22px}
+ .travel-details-page .spec-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .travel-details-page .related-grid{gap:16px}
+ .travel-details-page .travel-car-body{padding:18px}
+ .travel-details-page .travel-car-heading{min-height:105px}
+}
+@media(max-width:767.98px){
+ .travel-details-page .details-breadcrumb-wrap{padding-top:15px}
+ .travel-details-page .vehicle-intro{align-items:start;padding-top:17px;padding-bottom:24px}
+ .travel-details-page .vehicle-intro h1{font-size:38px;letter-spacing:-1.5px}
+ .travel-details-page .vehicle-intro p{font-size:16px}
+ .travel-details-page .details-layout{grid-template-columns:1fr;gap:26px;padding-bottom:58px}
+ .travel-details-page .vehicle-gallery{grid-template-columns:1fr;gap:10px}
+ .travel-details-page .gallery-main{height:auto;aspect-ratio:16/10}
+ .travel-details-page .gallery-thumbnails{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+ .travel-details-page .gallery-thumb{height:auto;aspect-ratio:1.3}
+ .travel-details-page .details-block{padding-top:30px}
+ .travel-details-page .details-block h2{font-size:28px}
+ .travel-details-page .booking-card{position:static;order:-1}
+ .travel-details-page .related-section{padding:55px 0 62px}
+ .travel-details-page .related-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .travel-details-page .related-grid .travel-car-card:last-child{display:none}
+ .travel-details-page .related-heading h2{font-size:29px}
+}
+@media(max-width:480px){
+ .travel-details-page .vehicle-intro{display:block}
+ .travel-details-page .vehicle-intro h1{font-size:34px}
+ .travel-details-page .gallery-expand{right:9px;bottom:9px;padding:8px 10px;font-size:12px}
+ .travel-details-page .spec-item{min-height:74px;padding:12px 10px;gap:9px}
+ .travel-details-page .spec-item small{font-size:12px}
+ .travel-details-page .spec-item strong{font-size:14px}
+ .travel-details-page .equipment-list{gap:12px 10px}
+ .travel-details-page .equipment-list li{font-size:14px}
+ .travel-details-page .booking-card{padding:19px}
+ .travel-details-page .related-grid{grid-template-columns:1fr}
+ .travel-details-page .related-grid .travel-car-card:last-child{display:flex}
+ .travel-details-page .travel-car-heading{min-height:0}
+ .travel-details-page .photo-preview{padding:54px 30px 20px;width:100vw;height:100dvh;border-radius:0}
+ .travel-details-page .preview-prev{left:4px}.travel-details-page .preview-next{right:4px}
+}

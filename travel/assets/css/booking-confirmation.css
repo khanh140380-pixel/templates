@@ -1,0 +1,63 @@
+/* Page-specific confirmation presentation. */
+.travel-booking-confirmation-page [hidden]{display:none!important}
+.travel-booking-confirmation-page .booking-progress{margin-bottom:28px}
+.travel-booking-confirmation-page .confirmation-gate{display:grid;grid-template-columns:56px minmax(0,1fr) auto;align-items:center;gap:18px;padding:26px;border:1px solid #e5e9e2;border-radius:17px;background:#fff;box-shadow:0 10px 28px rgba(38,51,45,.05)}
+.travel-booking-confirmation-page .confirmation-gate-icon{display:grid;width:54px;height:54px;place-items:center;border-radius:16px;background:#f7f5ed;color:#214e3d;font-size:23px}
+.travel-booking-confirmation-page .confirmation-gate .eyebrow{margin:0 0 5px;color:#9b6943;font-size:11px;font-weight:800;letter-spacing:.12em}
+.travel-booking-confirmation-page .confirmation-gate h2{margin:0;color:#214e3d;font:700 23px/1.3 "Plus Jakarta Sans",sans-serif}
+.travel-booking-confirmation-page .confirmation-gate p:not(.eyebrow){max-width:690px;margin:7px 0 0;color:#66736b;font-size:15px;line-height:1.6}
+.travel-booking-confirmation-page .confirmation-gate .btn{min-height:48px;white-space:nowrap}
+.travel-booking-confirmation-page .confirmation-content{display:grid;gap:22px}
+.travel-booking-confirmation-page .confirmation-status-card{display:grid;grid-template-columns:68px minmax(0,1fr) auto;align-items:center;gap:17px;padding:23px 25px;border:1px solid #dce8dc;border-radius:17px;background:linear-gradient(110deg,#f4f8f1,#fff 76%);box-shadow:0 12px 32px rgba(38,51,45,.06)}
+.travel-booking-confirmation-page .confirmation-status-icon{display:grid;width:64px;height:64px;place-items:center;border-radius:50%;background:#214e3d;color:#fff;font-size:25px;box-shadow:0 8px 18px rgba(33,78,61,.18)}
+.travel-booking-confirmation-page .confirmation-status-copy .eyebrow{margin:0 0 5px;color:#9b6943;font-size:11px;font-weight:800;letter-spacing:.12em}
+.travel-booking-confirmation-page .confirmation-status-copy h2{margin:0;color:#214e3d;font:800 clamp(21px,2.2vw,29px)/1.25 "Plus Jakarta Sans",sans-serif}
+.travel-booking-confirmation-page .confirmation-status-copy>p:last-child{margin:6px 0 0;color:#59675f;font-size:15px;line-height:1.55}
+.travel-booking-confirmation-page .confirmation-reference{display:flex;min-width:180px;flex-direction:column;gap:5px;padding:13px 15px;border:1px solid #e4e8df;border-radius:11px;background:#fff}
+.travel-booking-confirmation-page .confirmation-reference span{color:#879189;font-size:10px;font-weight:800;letter-spacing:.12em}
+.travel-booking-confirmation-page .confirmation-reference strong{color:#214e3d;font:700 16px/1.4 "Plus Jakarta Sans",sans-serif;overflow-wrap:anywhere}
+.travel-booking-confirmation-page .confirmation-badges{display:grid;grid-column:2/-1;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.travel-booking-confirmation-page .confirmation-badges>div{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:5px 9px;padding:12px 14px;border:1px solid #e3e9e1;border-radius:10px;background:#fff}
+.travel-booking-confirmation-page .confirmation-badges>div>span{color:#738077;font-size:13px}
+.travel-booking-confirmation-page .confirmation-badges>div>strong{justify-self:end;padding:4px 9px;border-radius:999px;background:#edf5ed;color:#214e3d;font-size:12px;font-weight:800}
+.travel-booking-confirmation-page .confirmation-badges>div>small{grid-column:1/-1;color:#768279;font-size:12px;line-height:1.45}
+.travel-booking-confirmation-page .confirmation-prototype-note{display:flex;grid-column:1/-1;align-items:flex-start;gap:8px;margin:0;color:#68756d;font-size:12px;line-height:1.5}
+.travel-booking-confirmation-page .confirmation-prototype-note i{margin-top:2px;color:#9b6943}
+.travel-booking-confirmation-page .confirmation-layout{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(330px,1fr);align-items:start;gap:26px}
+.travel-booking-confirmation-page .confirmation-details-column{display:grid;gap:16px;min-width:0}
+.travel-booking-confirmation-page .confirmation-card{padding:22px 24px;border:1px solid #e4e8df;border-radius:16px;background:#fff;box-shadow:0 9px 24px rgba(38,51,45,.05)}
+.travel-booking-confirmation-page .confirmation-card-heading{display:flex;align-items:center;gap:12px;margin-bottom:17px}
+.travel-booking-confirmation-page .confirmation-card-icon{display:grid;width:43px;height:43px;flex:0 0 43px;place-items:center;border-radius:13px;background:#f7f5ed;color:#214e3d;font-size:18px}
+.travel-booking-confirmation-page .confirmation-card-heading .eyebrow{margin:0 0 3px;color:#9b6943;font-size:10px;font-weight:800;letter-spacing:.12em}
+.travel-booking-confirmation-page .confirmation-card-heading h2{margin:0;color:#214e3d;font:700 20px/1.3 "Plus Jakarta Sans",sans-serif}
+.travel-booking-confirmation-page .confirmation-info-list{display:grid;gap:0;margin:0}
+.travel-booking-confirmation-page .confirmation-info-list>div{display:flex;justify-content:space-between;gap:18px;padding:10px 0;border-bottom:1px solid #edf0eb}
+.travel-booking-confirmation-page .confirmation-info-list>div:last-child{border-bottom:0}
+.travel-booking-confirmation-page .confirmation-info-list dt{flex:0 0 38%;margin:0;color:#748077;font-size:14px;font-weight:500;line-height:1.5}
+.travel-booking-confirmation-page .confirmation-info-list dd{min-width:0;margin:0;color:#26332d;font-size:14px;font-weight:700;line-height:1.5;text-align:right;overflow-wrap:anywhere}
+.travel-booking-confirmation-page .confirmation-payment-note{margin:14px 0 0;padding:12px 13px;border-radius:9px;background:#f7f5ed;color:#68756d;font-size:13px;line-height:1.55}
+.travel-booking-confirmation-page .confirmation-next-steps{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.travel-booking-confirmation-page .confirmation-next-steps li{display:flex;align-items:flex-start;gap:11px}
+.travel-booking-confirmation-page .confirmation-next-steps li>span{display:grid;width:25px;height:25px;flex:0 0 25px;place-items:center;border-radius:50%;background:#eaf1e9;color:#214e3d;font-size:12px;font-weight:800}
+.travel-booking-confirmation-page .confirmation-next-steps p{margin:2px 0 0;color:#59675f;font-size:14px;line-height:1.55}
+.travel-booking-confirmation-page .confirmation-contact-link{display:inline-flex;align-items:center;gap:8px;margin-top:17px;color:#214e3d;font-size:15px;font-weight:700;text-decoration:none}
+.travel-booking-confirmation-page .confirmation-contact-link i{color:#e88b45}
+.travel-booking-confirmation-page .confirmation-summary{min-width:0}
+@media(min-width:992px) and (min-height:850px){.travel-booking-confirmation-page .confirmation-summary{position:sticky;top:24px}}
+.travel-booking-confirmation-page .confirmation-unsupported-charges{display:grid;gap:7px;margin-top:8px;padding:10px 0;border-top:1px solid #edf0eb}
+.travel-booking-confirmation-page .confirmation-unsupported-charges>div{display:flex;justify-content:space-between;gap:10px;color:#77837b;font-size:12px;line-height:1.4}
+.travel-booking-confirmation-page .confirmation-unsupported-charges strong{color:#7d8981;font-weight:600;text-align:right}
+.travel-booking-confirmation-page .confirmation-total-lines{display:grid;gap:9px;padding:14px 0 7px;border-top:1px solid #e9ece6}
+.travel-booking-confirmation-page .confirmation-total-lines>div{display:flex;justify-content:space-between;gap:10px;color:#59675f;font-size:14px}
+.travel-booking-confirmation-page .confirmation-total-lines strong{color:#214e3d;font-size:16px;white-space:nowrap}
+.travel-booking-confirmation-page .confirmation-summary-note{margin:7px 0 0;color:#707d74;font-size:12px;line-height:1.5}
+.travel-booking-confirmation-page .confirmation-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:21px}
+.travel-booking-confirmation-page .confirmation-actions .btn{min-height:48px;padding:12px 18px;border-radius:9px;font-size:15px;font-weight:700}
+.travel-booking-confirmation-page .confirmation-actions .btn-outline-forest{border:1px solid #214e3d;background:#fff;color:#214e3d}
+.travel-booking-confirmation-page .confirmation-actions .btn-outline-forest:hover{background:#f0f5f0}
+.travel-booking-confirmation-page .confirmation-actions .btn-orange{border:1px solid #e88b45;background:#e88b45;color:#fff}
+.travel-booking-confirmation-page .confirmation-actions .btn-orange:hover{border-color:#d77b36;background:#d77b36}
+@media(max-width:991.98px){.travel-booking-confirmation-page .confirmation-layout{grid-template-columns:1fr;gap:20px}.travel-booking-confirmation-page .confirmation-summary{position:static;top:auto}.travel-booking-confirmation-page .confirmation-status-card{grid-template-columns:58px minmax(0,1fr);gap:13px}.travel-booking-confirmation-page .confirmation-status-icon{width:54px;height:54px;font-size:21px}.travel-booking-confirmation-page .confirmation-reference{grid-column:2;grid-row:2}.travel-booking-confirmation-page .confirmation-badges{grid-column:1/-1;grid-row:3}}
+@media(max-width:767.98px){.travel-booking-confirmation-page .booking-progress{margin-bottom:22px}.travel-booking-confirmation-page .confirmation-gate{grid-template-columns:46px minmax(0,1fr);padding:19px;gap:12px}.travel-booking-confirmation-page .confirmation-gate-icon{width:44px;height:44px;font-size:19px}.travel-booking-confirmation-page .confirmation-gate .btn{grid-column:1/-1;justify-self:start}.travel-booking-confirmation-page .confirmation-content{gap:17px}.travel-booking-confirmation-page .confirmation-status-card{padding:18px}.travel-booking-confirmation-page .confirmation-badges{grid-template-columns:1fr}.travel-booking-confirmation-page .confirmation-prototype-note{grid-column:1/-1}.travel-booking-confirmation-page .confirmation-card{padding:19px}.travel-booking-confirmation-page .confirmation-info-list dt,.travel-booking-confirmation-page .confirmation-info-list dd{font-size:13px}.travel-booking-confirmation-page .confirmation-actions{align-items:stretch;flex-direction:column}.travel-booking-confirmation-page .confirmation-actions .btn{width:100%}}
+@media(max-width:575.98px){.travel-booking-confirmation-page .confirmation-status-card{grid-template-columns:46px minmax(0,1fr);gap:11px;padding:16px}.travel-booking-confirmation-page .confirmation-status-icon{width:44px;height:44px;font-size:18px}.travel-booking-confirmation-page .confirmation-reference{grid-column:1/-1;grid-row:auto}.travel-booking-confirmation-page .confirmation-badges{grid-column:1/-1;grid-row:auto}.travel-booking-confirmation-page .confirmation-status-copy h2{font-size:21px}.travel-booking-confirmation-page .confirmation-status-copy>p:last-child{font-size:14px}.travel-booking-confirmation-page .confirmation-info-list>div{gap:12px}.travel-booking-confirmation-page .confirmation-info-list dt{flex-basis:42%}.travel-booking-confirmation-page .confirmation-summary{padding:19px}.travel-booking-confirmation-page .confirmation-summary .summary-vehicle>img{width:92px;height:64px;flex-basis:92px}.travel-booking-confirmation-page .confirmation-summary .summary-trip-list dt,.travel-booking-confirmation-page .confirmation-summary .summary-trip-list dd{font-size:12px}.travel-booking-confirmation-page .confirmation-summary .summary-edit-links{gap:12px}.travel-booking-confirmation-page .confirmation-summary .summary-edit-links a{font-size:12px}}
+@media print{.travel-booking-confirmation-page .site-header,.travel-booking-confirmation-page .travel-booking-intro,.travel-booking-confirmation-page .booking-progress,.travel-booking-confirmation-page .site-footer,.travel-booking-confirmation-page .confirmation-actions,.travel-booking-confirmation-page .confirmation-gate{display:none!important}.travel-booking-confirmation-page .travel-booking-main{padding:0!important}.travel-booking-confirmation-page .confirmation-content{display:grid!important}.travel-booking-confirmation-page .confirmation-layout{grid-template-columns:1.5fr 1fr;gap:12px}.travel-booking-confirmation-page .confirmation-card,.travel-booking-confirmation-page .confirmation-summary,.travel-booking-confirmation-page .confirmation-status-card{box-shadow:none;break-inside:avoid}.travel-booking-confirmation-page .confirmation-summary{position:static!important}}

@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#214e3d">
+  <meta name="description" content="Choose a Roam rental car for your next road trip.">
+  <title>Choose your ride — Roam Rentals</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/booking.css" rel="stylesheet">
+  <link href="assets/css/booking-vehicles.css" rel="stylesheet">
+</head>
+<body class="travel-booking-page travel-booking-vehicles-page">
+<header class="site-header">
+  <nav class="navbar navbar-expand-lg container py-3" aria-label="Main navigation">
+    <a class="navbar-brand brand" href="index.html" aria-label="Roam Rentals home"><span class="brand-mark"><i class="fa-solid fa-compass" aria-hidden="true"></i></span> roam<span class="brand-dot">.</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto gap-lg-4">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="cars.html">Our fleet</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#why-us">Why Roam</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#how-it-works">How it works</a></li>
+      </ul>
+      <a class="nav-phone d-none d-lg-flex" href="tel:+18005550142"><i class="fa-solid fa-phone" aria-hidden="true"></i><span><small>Need a hand?</small><strong>+1 (800) 555-0142</strong></span></a>
+      <a class="btn btn-forest nav-cta" href="index.html#booking">Book a car <i class="fa-solid fa-arrow-right ms-2" aria-hidden="true"></i></a>
+    </div>
+  </nav>
+</header>
+<main>
+  <section class="travel-booking-intro" aria-labelledby="bookingPageTitle">
+    <div class="container">
+      <span class="eyebrow">FIND YOUR WHEELS</span>
+      <h1 id="bookingPageTitle">Choose your perfect ride.</h1>
+      <p>Find the right car for the road ahead.</p>
+    </div>
+  </section>
+  <section class="travel-booking-main travel-vehicle-selection" aria-label="Choose a rental vehicle">
+    <div class="container">
+      <nav class="booking-progress" aria-label="Booking progress">
+        <ol class="booking-progress-list">
+          <li class="booking-progress-step is-complete" aria-label="Date and Location, completed"><span class="booking-progress-marker"><i class="fa-solid fa-check" aria-hidden="true"></i></span><span class="booking-progress-label">Date &amp; Location</span></li>
+          <li class="booking-progress-step is-active" aria-current="step"><span class="booking-progress-marker">2</span><span class="booking-progress-label">Vehicle</span></li>
+          <li class="booking-progress-step"><span class="booking-progress-marker">3</span><span class="booking-progress-label">Extras</span></li>
+          <li class="booking-progress-step"><span class="booking-progress-marker">4</span><span class="booking-progress-label">Protection Plan</span></li>
+          <li class="booking-progress-step"><span class="booking-progress-marker">5</span><span class="booking-progress-label">Checkout</span></li>
+          <li class="booking-progress-step"><span class="booking-progress-marker">6</span><span class="booking-progress-label">Confirmation</span></li>
+        </ol>
+      </nav>
+
+      <section class="trip-summary" aria-label="Your trip details">
+        <div class="trip-summary-heading"><span><i class="fa-solid fa-route" aria-hidden="true"></i></span><div><small>YOUR JOURNEY</small><strong>Trip details</strong></div></div>
+        <div class="trip-summary-item"><span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Pickup</span><strong id="summaryPickupLocation">—</strong><small id="summaryPickupDate">—</small></div>
+        <div class="trip-summary-item"><span><i class="fa-solid fa-flag-checkered" aria-hidden="true"></i> Return</span><strong id="summaryReturnLocation">—</strong><small id="summaryReturnDate">—</small></div>
+        <div class="trip-summary-duration"><i class="fa-regular fa-clock" aria-hidden="true"></i><span><small>Duration</small><strong id="summaryDuration">—</strong></span></div>
+        <a class="trip-edit-link" id="editTrip" href="booking.html"><i class="fa-solid fa-pen" aria-hidden="true"></i> Edit trip</a>
+      </section>
+
+      <div class="selection-workspace" id="vehicleSelectionLayout">
+        <aside class="vehicle-filter-panel" aria-label="Vehicle filters">
+          <div class="vehicle-filter-heading"><div><small>REFINE YOUR SEARCH</small><h2>Filters</h2></div><button type="button" class="vehicle-clear-link" id="clearFilters">Clear all</button></div>
+          <button type="button" class="vehicle-filter-toggle" id="filterToggle" aria-expanded="false" aria-controls="filterControls"><span><i class="fa-solid fa-sliders" aria-hidden="true"></i> Filters <span class="active-filter-count" id="activeFilterCount" hidden>0</span></span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+          <div class="vehicle-filter-controls" id="filterControls">
+            <fieldset class="vehicle-filter-group"><legend>Vehicle type</legend><div class="vehicle-check-grid">
+              <label><input type="checkbox" name="vehicleType" value="Economy"><span>Economy</span></label>
+              <label><input type="checkbox" name="vehicleType" value="Compact"><span>Compact</span></label>
+              <label><input type="checkbox" name="vehicleType" value="Sedan"><span>Sedan</span></label>
+              <label><input type="checkbox" name="vehicleType" value="SUV"><span>SUV</span></label>
+              <label><input type="checkbox" name="vehicleType" value="Convertible"><span>Convertible</span></label>
+              <label><input type="checkbox" name="vehicleType" value="Wagon"><span>Wagon</span></label>
+              <label><input type="checkbox" name="vehicleType" value="Minivan"><span>Minivan</span></label>
+            </div></fieldset>
+            <fieldset class="vehicle-filter-group"><legend>Price per day</legend><label class="visually-hidden" for="priceFilter">Maximum daily rental price</label><div class="filter-price-value"><span>Up to</span><strong id="priceValue">$110+</strong></div><input id="priceFilter" class="vehicle-price-range" type="range" min="30" max="110" step="1" value="110"><div class="range-limits"><span>$30</span><span>$110+</span></div></fieldset>
+            <fieldset class="vehicle-filter-group"><legend>Transmission</legend><div class="vehicle-check-grid"><label><input type="checkbox" name="transmission" value="Automatic"><span>Automatic</span></label><label><input type="checkbox" name="transmission" value="Manual"><span>Manual</span></label></div></fieldset>
+            <fieldset class="vehicle-filter-group"><legend>Fuel type</legend><div class="vehicle-check-grid"><label><input type="checkbox" name="fuelType" value="Gas"><span>Gas</span></label><label><input type="checkbox" name="fuelType" value="Hybrid"><span>Hybrid</span></label><label><input type="checkbox" name="fuelType" value="Diesel"><span>Diesel</span></label><label><input type="checkbox" name="fuelType" value="Electric"><span>Electric</span></label></div></fieldset>
+            <div class="vehicle-filter-group"><label class="vehicle-filter-label" for="passengerFilter">Passenger capacity</label><select id="passengerFilter" class="form-select"><option value="">Any capacity</option><option value="2-5">2–5 passengers</option><option value="6+">6 or more passengers</option></select></div>
+          </div>
+        </aside>
+
+        <section class="vehicle-results-column" aria-label="Available vehicles">
+          <div class="vehicle-results-toolbar"><div><span class="eyebrow">YOUR JOURNEY, YOUR CHOICE</span><h2>Available rides</h2><p id="resultCount" aria-live="polite">12 vehicles</p></div><label class="vehicle-sort-control" for="sortSelect"><span>Sort by</span><select class="form-select" id="sortSelect"><option value="recommended">Recommended</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="name">Name: A to Z</option></select></label></div>
+          <div class="vehicle-results-grid" id="vehicleResults" aria-live="polite"></div>
+          <section class="vehicle-empty-state" id="emptyResults" hidden aria-live="polite"><span><i class="fa-solid fa-car-side" aria-hidden="true"></i></span><h3>No rides match those filters</h3><p>Try changing your filters to see more options for the road ahead.</p><button class="btn btn-forest" type="button" id="clearEmptyFilters">Clear all filters</button></section>
+        </section>
+      </div>
+
+      <section class="vehicle-selection-bar" aria-label="Current vehicle selection">
+        <div><small>YOUR SELECTION</small><strong id="selectedVehicleLabel">Choose a ride to continue</strong><span id="selectionFeedback" role="status" aria-live="polite"></span></div>
+        <div class="selection-bar-actions"><a class="selection-back-link" id="backToStep1" href="booking.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back</a><button type="button" class="btn btn-orange" id="continueExtras" disabled>Continue to extras <i class="fa-solid fa-arrow-right ms-2" aria-hidden="true"></i></button></div>
+      </section>
+      <p class="vehicle-price-disclaimer">Sample rental estimates only. Rates are shown per day; totals use the trip duration and exclude extras and protection.</p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="container"><div class="row gy-4 footer-main">
+  <div class="col-lg-4"><a class="brand footer-brand" href="index.html"><span class="brand-mark"><i class="fa-solid fa-compass" aria-hidden="true"></i></span> roam<span class="brand-dot">.</span></a><p>Good cars for the long way round.<br>Go find your somewhere.</p><div class="socials"><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a></div></div>
+  <div class="col-6 col-lg-2"><h4>Explore</h4><a href="index.html">Home</a><a href="cars.html">Our fleet</a><a href="index.html#why-us">Why Roam</a><a href="index.html#how-it-works">How it works</a></div>
+  <div class="col-6 col-lg-2"><h4>Good to know</h4><a href="#">Rental FAQs</a><a href="#">Driver requirements</a><a href="#">Roadside help</a></div>
+  <div class="col-lg-4 footer-contact"><h4>Need a co-pilot?</h4><p>We’re here, day or night.</p><a href="tel:+18005550142"><i class="fa-solid fa-phone" aria-hidden="true"></i> +1 (800) 555-0142</a><a href="mailto:hello@roam.rentals"><i class="fa-regular fa-envelope" aria-hidden="true"></i> hello@roam.rentals</a></div>
+</div><div class="footer-bottom"><span>© <span id="currentYear">2026</span> Roam Rentals. Go make a memory.</span><div><a href="#">Privacy</a><a href="#">Terms</a></div><span class="footer-made">Made for the long way round <i class="fa-solid fa-heart" aria-hidden="true"></i></span></div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/booking-vehicles.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#214e3d">
+  <meta name="description" content="Complete your Roam Rentals trip details in this static checkout preview.">
+  <title>Checkout — Roam Rentals</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/booking.css" rel="stylesheet">
+  <link href="assets/css/booking-summary.css" rel="stylesheet">
+  <link href="assets/css/booking-checkout.css" rel="stylesheet">
+</head>
+<body class="travel-booking-page travel-booking-checkout-page">
+<header class="site-header">
+  <nav class="navbar navbar-expand-lg container py-3" aria-label="Main navigation">
+    <a class="navbar-brand brand" href="index.html" aria-label="Roam Rentals home"><span class="brand-mark"><i class="fa-solid fa-compass" aria-hidden="true"></i></span> roam<span class="brand-dot">.</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto gap-lg-4">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="cars.html">Our fleet</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#why-us">Why Roam</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#how-it-works">How it works</a></li>
+      </ul>
+      <a class="nav-phone d-none d-lg-flex" href="tel:+18005550142"><i class="fa-solid fa-phone" aria-hidden="true"></i><span><small>Need a hand?</small><strong>+1 (800) 555-0142</strong></span></a>
+      <a class="btn btn-forest nav-cta" href="index.html#booking">Book a car <i class="fa-solid fa-arrow-right ms-2" aria-hidden="true"></i></a>
+    </div>
+  </nav>
+</header>
+<main>
+  <section class="travel-booking-intro" aria-labelledby="checkoutPageTitle">
+    <div class="container">
+      <span class="eyebrow">ALMOST ON THE ROAD</span>
+      <h1 id="checkoutPageTitle">Your adventure is almost here.</h1>
+      <p>Complete your details and get ready for the journey ahead.</p>
+    </div>
+  </section>
+  <section class="travel-booking-main travel-booking-checkout-main" aria-label="Complete your booking">
+    <div class="container">
+      <nav class="booking-progress" aria-label="Booking progress">
+        <ol class="booking-progress-list">
+          <li class="booking-progress-step is-complete" aria-label="Date and Location, completed"><span class="booking-progress-marker"><i class="fa-solid fa-check" aria-hidden="true"></i></span><span class="booking-progress-label">Date &amp; Location</span></li>
+          <li class="booking-progress-step is-complete" aria-label="Vehicle, completed"><span class="booking-progress-marker"><i class="fa-solid fa-check" aria-hidden="true"></i></span><span class="booking-progress-label">Vehicle</span></li>
+          <li class="booking-progress-step is-complete" aria-label="Extras, completed"><span class="booking-progress-marker"><i class="fa-solid fa-check" aria-hidden="true"></i></span><span class="booking-progress-label">Extras</span></li>
+          <li class="booking-progress-step is-complete" aria-label="Protection Plan, completed"><span class="booking-progress-marker"><i class="fa-solid fa-check" aria-hidden="true"></i></span><span class="booking-progress-label">Protection Plan</span></li>
+          <li class="booking-progress-step is-active" aria-current="step" aria-label="Checkout, current step"><span class="booking-progress-marker">5</span><span class="booking-progress-label">Checkout</span></li>
+          <li class="booking-progress-step" aria-label="Confirmation, upcoming"><span class="booking-progress-marker">6</span><span class="booking-progress-label">Confirmation</span></li>
+        </ol>
+      </nav>
+      <div class="checkout-layout">
+        <form class="checkout-content" id="checkoutForm" novalidate>
+          <section class="checkout-card" aria-labelledby="customerTitle">
+            <div class="checkout-card-heading"><span class="checkout-card-icon"><i class="fa-regular fa-user" aria-hidden="true"></i></span><div><h2 id="customerTitle">Your details</h2><p>We’ll use these details to prepare your rental.</p></div></div>
+            <div class="checkout-field-grid">
+              <div class="checkout-field"><label for="firstName">First name <span aria-hidden="true">*</span></label><input id="firstName" name="c_fname" autocomplete="given-name" maxlength="255" required placeholder="First name"></div>
+              <div class="checkout-field"><label for="lastName">Last name <span aria-hidden="true">*</span></label><input id="lastName" name="c_lname" autocomplete="family-name" maxlength="255" required placeholder="Last name"></div>
+              <div class="checkout-field"><label for="email">Email address <span aria-hidden="true">*</span></label><input id="email" name="c_email" type="email" autocomplete="email" maxlength="255" required placeholder="you@example.com"></div>
+              <div class="checkout-field"><label for="phone">Phone number <span aria-hidden="true">*</span></label><input id="phone" name="c_phone" type="tel" autocomplete="tel" maxlength="50" required placeholder="Your phone number"></div>
+              <div class="checkout-field"><label for="country">Country</label><select id="country" name="c_country" autocomplete="country-name"><option value="">Select country (optional)</option><option value="US">United States</option><option value="CA">Canada</option><option value="GB">United Kingdom</option><option value="AU">Australia</option><option value="TH">Thailand</option><option value="OTHER">Other</option></select></div>
+              <div class="checkout-field"><label for="customerAddress">Street address</label><input id="customerAddress" name="c_address" autocomplete="street-address" maxlength="255" placeholder="Street address (optional)"></div>
+              <div class="checkout-field"><label for="customerCity">City</label><input id="customerCity" name="c_city" autocomplete="address-level2" maxlength="255" placeholder="City"></div>
+              <div class="checkout-field checkout-field-split"><div><label for="customerState">State / region</label><input id="customerState" name="c_state" autocomplete="address-level1" maxlength="255" placeholder="State or region"></div><div><label for="customerZip">ZIP / postal code</label><input id="customerZip" name="c_zip" autocomplete="postal-code" maxlength="255" placeholder="Postal code"></div></div>
+            </div>
+            <label class="checkout-check-row" for="invoiceToggle"><input id="invoiceToggle" name="is_invoice" type="checkbox" value="1"><span><strong>I need a company invoice</strong><small>Provide the billing company details below.</small></span></label>
+            <div class="invoice-fields" id="invoiceFields" hidden>
+              <div class="checkout-field-grid">
+                <div class="checkout-field"><label for="companyName">Company name <span aria-hidden="true">*</span></label><input id="companyName" name="b_company" maxlength="255" autocomplete="organization" placeholder="Company name"></div>
+                <div class="checkout-field"><label for="vatNumber">VAT number</label><input id="vatNumber" name="b_vat" maxlength="255" placeholder="VAT number"></div>
+                <div class="checkout-field"><label for="billingEmail">Billing email</label><input id="billingEmail" name="b_email" type="email" maxlength="255" autocomplete="email" placeholder="billing@example.com"></div>
+                <div class="checkout-field"><label for="billingPhone">Billing phone</label><input id="billingPhone" name="b_phone" type="tel" maxlength="50" autocomplete="tel" placeholder="Billing phone"></div>
+                <div class="checkout-field"><label for="billingAddress">Billing address</label><input id="billingAddress" name="b_address" maxlength="255" autocomplete="billing street-address" placeholder="Street address"></div>
+                <div class="checkout-field"><label for="billingCity">Billing city</label><input id="billingCity" name="b_city" maxlength="255" autocomplete="billing address-level2" placeholder="City"></div>
+                <div class="checkout-field"><label for="billingState">Billing state / region</label><input id="billingState" name="b_state" maxlength="255" autocomplete="billing address-level1" placeholder="State or region"></div>
+                <div class="checkout-field"><label for="billingZip">Billing ZIP / postal code</label><input id="billingZip" name="b_zip" maxlength="255" autocomplete="billing postal-code" placeholder="Postal code"></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="checkout-card" aria-labelledby="driverTitle">
+            <div class="checkout-card-heading"><span class="checkout-card-icon"><i class="fa-regular fa-id-card" aria-hidden="true"></i></span><div><h2 id="driverTitle">Driver &amp; trip notes</h2><p>Optional details supported by the rental form.</p></div></div>
+            <div class="checkout-field-grid">
+              <div class="checkout-field"><label for="birthDate">Date of birth</label><input id="birthDate" name="d_dob" type="date" autocomplete="bday"></div>
+              <div class="checkout-field"><label for="licenseNumber">Driver’s license number</label><input id="licenseNumber" name="d_license" maxlength="255" autocomplete="off" placeholder="License number"></div>
+              <div class="checkout-field"><label for="passportNumber">Passport number</label><input id="passportNumber" name="d_passport" maxlength="255" autocomplete="off" placeholder="Passport number"></div>
+              <div class="checkout-field"><label for="airline">Airline</label><input id="airline" name="airline" maxlength="255" placeholder="Airline (optional)"></div>
+              <div class="checkout-field"><label for="flightNumber">Flight number</label><input id="flightNumber" name="flight_number" maxlength="255" placeholder="Flight number"></div>
+              <div class="checkout-field checkout-field-full"><label for="bookingNotes">Additional notes</label><textarea id="bookingNotes" name="notes" rows="3" placeholder="Anything else the rental team should know?"></textarea></div>
+            </div>
+          </section>
+
+          <section class="checkout-card" aria-labelledby="paymentTitle">
+            <div class="checkout-card-heading"><span class="checkout-card-icon"><i class="fa-regular fa-credit-card" aria-hidden="true"></i></span><div><h2 id="paymentTitle">Payment method</h2><p>Select an enabled sample option. This prototype does not collect or process payment details.</p></div></div>
+            <div class="payment-options" role="radiogroup" aria-labelledby="paymentTitle">
+              <label class="payment-choice is-selected" data-payment-choice for="paymentCash"><input id="paymentCash" type="radio" name="payment_method" value="cash" required checked><span class="payment-choice-icon"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i></span><span class="payment-choice-copy"><strong>Pay in-store</strong><small>Payment preference recorded for this static preview.</small></span><span class="payment-choice-indicator" aria-hidden="true"><i class="fa-solid fa-check"></i></span></label>
+              <label class="payment-choice" data-payment-choice for="paymentBank"><input id="paymentBank" type="radio" name="payment_method" value="bank"><span class="payment-choice-icon"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></span><span class="payment-choice-copy"><strong>Wire Transfer</strong><small>Payment preference recorded for this static preview.</small></span><span class="payment-choice-indicator" aria-hidden="true"><i class="fa-solid fa-check"></i></span></label>
+            </div>
+            <div class="payment-advance-note" id="advancePaymentNote" role="note"></div>
+          </section>
+
+          <section class="checkout-card terms-card" aria-labelledby="termsTitle">
+            <div class="checkout-card-heading"><span class="checkout-card-icon"><i class="fa-regular fa-pen-to-square" aria-hidden="true"></i></span><div><h2 id="termsTitle">Rental terms</h2><p>Review the rental terms and provide the required signature.</p></div></div>
+            <p class="terms-copy">Please review the <a href="content.html" target="_blank" rel="noopener">Travel Rental Terms</a> before signing this static checkout preview.</p>
+            <div class="signature-wrap" id="signatureWrap">
+              <label for="signaturePad">Draw your signature <span aria-hidden="true">*</span></label>
+              <canvas id="signaturePad" width="900" height="190" aria-label="Signature pad"></canvas>
+              <input type="hidden" id="signature" name="signature">
+              <div class="signature-actions"><span>Use your pointer or touch to sign.</span><button type="button" id="clearSignature">Clear signature</button></div>
+              <p class="field-error" id="signatureError" hidden>A signature is required to accept the rental terms.</p>
+            </div>
+            <label class="checkout-check-row terms-agreement" id="termsCheckboxRow" for="agreeTerms" hidden><input id="agreeTerms" name="agree_rental_terms" type="checkbox" value="1"><span>I have read and agree to the <a href="content.html" target="_blank" rel="noopener">Travel Rental Terms</a>.</span></label>
+          </section>
+
+          <div class="checkout-actions">
+            <a class="checkout-back-link" id="backToProtection" href="booking-protection.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to Protection Plan</a>
+            <button class="btn btn-orange checkout-complete" id="completeBooking" type="button" data-next-step="booking-confirmation.html" disabled>Complete Booking <i class="fa-solid fa-arrow-right ms-2" aria-hidden="true"></i></button>
+          </div>
+          <p class="checkout-requirement" id="checkoutRequirement" role="status">Add complete trip and vehicle details, required contact information, a payment method, and rental terms acceptance to continue.</p>
+          <div class="checkout-feedback" id="checkoutFeedback" role="status" aria-live="polite" hidden></div>
+        </form>
+
+        <aside class="travel-booking-summary checkout-summary" id="bookingSummary" aria-labelledby="bookingSummaryTitle">
+          <div class="summary-panel-heading"><div><span class="eyebrow">YOUR ROAD TRIP</span><h2 id="bookingSummaryTitle">Booking Summary</h2></div><span class="summary-heading-icon" aria-hidden="true"><i class="fa-regular fa-clipboard"></i></span></div>
+          <section class="summary-vehicle" aria-label="Selected vehicle"><img id="summaryVehicleImage" src="" alt="" hidden><div><span class="summary-kicker" id="summaryVehicleCategory">SELECTED VEHICLE</span><h3 id="summaryVehicleName">Vehicle not selected</h3><p id="summaryVehicleSpecs">Choose a vehicle in Step 2 to see its details.</p></div></section>
+          <dl class="summary-trip-list">
+            <div><dt>Pickup location</dt><dd id="summaryPickupLocation">—</dd></div>
+            <div><dt>Pickup date &amp; time</dt><dd id="summaryPickupDate">—</dd></div>
+            <div><dt>Return location</dt><dd id="summaryReturnLocation">—</dd></div>
+            <div><dt>Return date &amp; time</dt><dd id="summaryReturnDate">—</dd></div>
+            <div><dt>Rental duration</dt><dd id="summaryDuration">—</dd></div>
+          </dl>
+          <div class="summary-edit-links"><a id="editTrip" href="booking.html"><i class="fa-solid fa-pen" aria-hidden="true"></i> Edit trip</a><a id="editVehicle" href="booking-vehicles.html"><i class="fa-solid fa-car-side" aria-hidden="true"></i> Change vehicle</a></div>
+          <div class="summary-price-lines">
+            <div class="summary-price-line"><span>Vehicle rental<small id="vehicleRateDetail">Sample daily rate</small></span><strong id="vehicleRentalSubtotal">—</strong></div>
+            <div class="summary-extras-block"><div class="summary-price-line"><span>Selected extras</span><strong id="extrasSubtotal">$0.00</strong></div><ul class="summary-extra-list" id="summaryExtrasList"><li>No extras selected</li></ul></div>
+            <div class="summary-protection-line"><div class="summary-price-line"><span>Protection plan<small id="protectionRateDetail">No additional plan</small></span><strong id="protectionSubtotal">$0.00</strong></div></div>
+            <div class="summary-voucher-line summary-price-line" id="summaryVoucherRow" hidden><span id="summaryVoucherLabel">Voucher discount</span><strong id="summaryVoucherValue">Not verified</strong></div>
+          </div>
+          <div class="summary-current-subtotal"><span>Estimated booking total</span><strong id="currentSubtotal">—</strong></div>
+          <div class="checkout-supported-charges" aria-label="Other application charge categories">
+            <div><span>Relocation charge</span><strong>Not calculated</strong></div>
+            <div><span>Delivery / collection</span><strong>Not calculated</strong></div>
+            <div><span>Out-of-hours fee</span><strong>Not calculated</strong></div>
+            <div><span>VAT and other taxes</span><strong>Not calculated</strong></div>
+          </div>
+          <p class="checkout-summary-omissions" id="checkoutSummaryOmissions">Taxes and location or service charges are not included because no configured sample amounts are available.</p>
+          <div class="checkout-payment-totals" aria-label="Payment timing estimate">
+            <div><span>Amount due now</span><strong id="amountPayableNow">—</strong></div>
+            <div><span>Remaining balance</span><strong id="remainingBalance">—</strong></div>
+          </div>
+          <p class="checkout-summary-note" id="advancePaymentNoteSummary">The sample advance payment setting is shown below. No reservation or payment is created.</p>
+          <p class="summary-demo-note">Sample estimate only. Voucher discounts are not verified.</p>
+          <p class="summary-missing-note" id="bookingContextNotice" hidden></p>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="container"><div class="row gy-4 footer-main">
+  <div class="col-lg-4"><a class="brand footer-brand" href="index.html"><span class="brand-mark"><i class="fa-solid fa-compass" aria-hidden="true"></i></span> roam<span class="brand-dot">.</span></a><p>Good cars for the long way round.<br>Go find your somewhere.</p><div class="socials"><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a></div></div>
+  <div class="col-6 col-lg-2"><h4>Explore</h4><a href="index.html">Home</a><a href="cars.html">Our fleet</a><a href="index.html#why-us">Why Roam</a><a href="index.html#how-it-works">How it works</a></div>
+  <div class="col-6 col-lg-2"><h4>Good to know</h4><a href="#">Rental FAQs</a><a href="#">Driver requirements</a><a href="#">Roadside help</a></div>
+  <div class="col-lg-4 footer-contact"><h4>Need a co-pilot?</h4><p>We’re here, day or night.</p><a href="tel:+18005550142"><i class="fa-solid fa-phone" aria-hidden="true"></i> +1 (800) 555-0142</a><a href="mailto:hello@roam.rentals"><i class="fa-regular fa-envelope" aria-hidden="true"></i> hello@roam.rentals</a></div>
+</div><div class="footer-bottom"><span>© <span id="currentYear">2026</span> Roam Rentals. Go make a memory.</span><div><a href="#">Privacy</a><a href="#">Terms</a></div><span class="footer-made">Made for the long way round <i class="fa-solid fa-heart" aria-hidden="true"></i></span></div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/booking-summary.js"></script>
+<script src="assets/js/booking-checkout.js"></script>
+</body>
+</html>

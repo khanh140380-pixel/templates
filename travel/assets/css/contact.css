@@ -1,0 +1,75 @@
+/* Travel Contact page styles; all selectors stay within this page. */
+.travel-contact-page{background:#fffdf8;color:#26332d}
+.travel-contact-page .contact-banner{position:relative;min-height:285px;display:flex;align-items:center;overflow:hidden;color:#fff;background-color:#214e3d;background-image:linear-gradient(90deg,rgba(16,48,37,.86) 0%,rgba(18,52,40,.71) 40%,rgba(19,48,38,.28) 73%,rgba(19,48,38,.1) 100%),url('../images/hero-adventure.png');background-position:center,70% 56%;background-size:cover,cover;background-repeat:no-repeat,no-repeat}
+.travel-contact-page .contact-banner-content{position:relative;z-index:1;padding-top:30px;padding-bottom:34px}
+.travel-contact-page .contact-banner .breadcrumb{margin:0 0 19px;color:rgba(255,255,255,.78);font-size:14px}
+.travel-contact-page .contact-banner .breadcrumb a{color:#fff;text-decoration:none}
+.travel-contact-page .contact-banner .breadcrumb-item.active{color:#fff}
+.travel-contact-page .contact-banner .eyebrow{margin:0 0 9px;color:#f0d7be;font-size:12px;letter-spacing:1.55px}
+.travel-contact-page .contact-banner h1{max-width:700px;margin:0 0 9px;color:#fff;font:800 clamp(40px,4.6vw,52px)/1.12 'Plus Jakarta Sans',sans-serif;letter-spacing:-2px}
+.travel-contact-page .contact-banner-content>p:last-child{margin:0;color:rgba(255,255,255,.92);font-size:17px;line-height:1.6}
+.travel-contact-page .contact-main{padding:76px 0 88px;background:#fffdf8}
+.travel-contact-page .contact-layout{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);align-items:start;gap:clamp(35px,6vw,78px)}
+.travel-contact-page .contact-details>.eyebrow,.travel-contact-page .contact-form-heading .eyebrow{margin:0 0 10px;color:#66866b;font-size:12px;letter-spacing:1.5px}
+.travel-contact-page .contact-details h2,.travel-contact-page .contact-form-heading h2{margin:0 0 13px;color:#214e3d;font:700 clamp(30px,3.2vw,36px)/1.2 'Plus Jakarta Sans',sans-serif;letter-spacing:-1.3px}
+.travel-contact-page .contact-intro{max-width:430px;margin:0 0 27px;color:#68756c;font-size:16px;line-height:1.7}
+.travel-contact-page .contact-detail-list{display:grid;gap:14px}
+.travel-contact-page .contact-detail{display:grid;grid-template-columns:46px minmax(0,1fr);gap:14px;align-items:start;padding:17px 0;border-bottom:1px solid #e8e7de}
+.travel-contact-page .contact-icon{display:grid;place-items:center;width:43px;height:43px;border-radius:50%;background:#eaf0e7;color:#214e3d;font-size:17px}
+.travel-contact-page .contact-detail h3{margin:0 0 4px;color:#214e3d;font:700 19px/1.35 'Plus Jakarta Sans',sans-serif}
+.travel-contact-page .contact-detail address,.travel-contact-page .contact-detail a{display:block;margin:0;color:#46574d;font-size:16px;line-height:1.6;font-style:normal;text-decoration:none;overflow-wrap:anywhere}
+.travel-contact-page .contact-detail a:hover{color:#b96025;text-decoration:underline;text-underline-offset:3px}
+.travel-contact-page .contact-detail small{display:block;margin-top:3px;color:#849087;font-size:13px;line-height:1.5}
+.travel-contact-page .contact-road-note{display:flex;align-items:center;gap:14px;margin-top:27px;padding:17px 18px;border-radius:6px;background:#f7f5ed}
+.travel-contact-page .contact-road-note>span{display:grid;place-items:center;flex:none;width:41px;height:41px;border-radius:50%;background:#214e3d;color:#f4a16d;font-size:17px}
+.travel-contact-page .contact-road-note p{margin:0;color:#59685e;font-size:15px;line-height:1.55}
+.travel-contact-page .contact-road-note a{color:#214e3d;font-weight:700;text-decoration:none}
+.travel-contact-page .contact-road-note a i{margin-left:5px;color:#e88b45}
+.travel-contact-page .contact-form-card{padding:31px 33px 30px;border:1px solid #e6e4da;border-radius:8px;background:#fff;box-shadow:0 14px 36px rgba(36,52,46,.07)}
+.travel-contact-page .contact-form-heading{margin-bottom:24px}
+.travel-contact-page .contact-form-heading h2{font-size:28px;margin-bottom:8px}
+.travel-contact-page .contact-form-heading>p:last-child{margin:0;color:#68756c;font-size:14px;line-height:1.5}
+.travel-contact-page .required-mark{color:#c9672b;font-weight:700}
+.travel-contact-page .contact-field{margin-bottom:17px}
+.travel-contact-page .contact-field label{display:block;margin-bottom:6px;color:#33483b;font-size:15px;font-weight:700}
+.travel-contact-page .contact-field input,.travel-contact-page .contact-field textarea{display:block;width:100%;border:1px solid #d9ded6;border-radius:5px;background:#fff;color:#26332d;font:16px/1.5 'DM Sans',sans-serif;outline:none}
+.travel-contact-page .contact-field input{height:50px;padding:0 13px}
+.travel-contact-page .contact-field textarea{min-height:145px;padding:11px 13px;resize:vertical}
+.travel-contact-page .contact-field input::placeholder,.travel-contact-page .contact-field textarea::placeholder{color:#99a19b}
+.travel-contact-page .contact-field input:focus,.travel-contact-page .contact-field textarea:focus{border-color:#66866b;box-shadow:0 0 0 3px rgba(102,134,107,.15)}
+.travel-contact-page .contact-field input[aria-invalid="true"],.travel-contact-page .contact-field textarea[aria-invalid="true"],.travel-contact-page .contact-consent input[aria-invalid="true"]{border-color:#bd4e3a}
+.travel-contact-page .field-error{display:block;min-height:0;margin-top:4px;color:#a13f32;font-size:13px;line-height:1.45}
+.travel-contact-page .field-error:empty{display:none}
+.travel-contact-page .contact-consent{display:grid;grid-template-columns:18px minmax(0,1fr);gap:9px;align-items:start;margin:2px 0 16px}
+.travel-contact-page .contact-consent input{width:17px;height:17px;margin:3px 0 0;accent-color:#214e3d}
+.travel-contact-page .contact-consent label{color:#59685e;font-size:14px;line-height:1.55}
+.travel-contact-page .contact-consent .field-error{grid-column:2}
+.travel-contact-page .form-privacy-note{display:flex;align-items:flex-start;gap:8px;margin:0 0 17px;color:#7a857d;font-size:13px;line-height:1.5}
+.travel-contact-page .form-privacy-note i{flex:none;margin-top:3px;color:#66866b}
+.travel-contact-page .contact-submit{width:100%;min-height:50px;border:0;border-radius:5px;background:#e88b45;color:#fff;font:700 15px/1.45 'Plus Jakarta Sans',sans-serif}
+.travel-contact-page .contact-submit:hover{background:#d47736;color:#fff}
+.travel-contact-page .form-status{min-height:0;margin:0;color:#55685b;font-size:14px;line-height:1.55}
+.travel-contact-page .form-status:not(:empty){margin-top:13px;padding:12px 14px;border:1px solid #dce8dc;border-radius:5px;background:#f2f7f0}
+@media(max-width:991.98px){
+ .travel-contact-page .contact-main{padding:62px 0 72px}
+ .travel-contact-page .contact-layout{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:30px}
+ .travel-contact-page .contact-form-card{padding:26px}
+}
+@media(max-width:767.98px){
+ .travel-contact-page .contact-banner{min-height:270px;background-position:center,72% 56%}
+ .travel-contact-page .contact-banner-content{padding-top:25px;padding-bottom:28px}
+ .travel-contact-page .contact-banner h1{font-size:42px;letter-spacing:-1.7px}
+ .travel-contact-page .contact-banner-content>p:last-child{font-size:16px}
+ .travel-contact-page .contact-main{padding:52px 0 60px}
+ .travel-contact-page .contact-layout{grid-template-columns:1fr;gap:34px}
+ .travel-contact-page .contact-details h2{font-size:32px}
+ .travel-contact-page .contact-form-card{padding:25px}
+}
+@media(max-width:480px){
+ .travel-contact-page .contact-banner{min-height:260px;background-position:center,76% center}
+ .travel-contact-page .contact-banner h1{font-size:36px;letter-spacing:-1.4px}
+ .travel-contact-page .contact-banner .breadcrumb{font-size:13px;margin-bottom:16px}
+ .travel-contact-page .contact-main{padding:43px 0 51px}
+ .travel-contact-page .contact-form-card{padding:20px 18px}
+ .travel-contact-page .contact-form-heading h2{font-size:25px}
+}

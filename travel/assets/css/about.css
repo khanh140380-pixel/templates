@@ -1,0 +1,140 @@
+/* Travel About page only. Shared Travel tokens and components come from cars.css. */
+.travel-about-page{background:#fffdf8;color:#26332d}
+.travel-about-page .about-hero{position:relative;min-height:440px;display:flex;align-items:center;overflow:hidden;color:#fff;background-color:#214e3d;background-image:linear-gradient(90deg,rgba(16,48,37,.84) 0%,rgba(18,52,40,.72) 38%,rgba(19,48,38,.28) 68%,rgba(19,48,38,.06) 100%),url('../images/hero-adventure.png');background-position:center,center 54%;background-size:cover,cover;background-repeat:no-repeat,no-repeat}
+.travel-about-page .about-hero-content{position:relative;z-index:1;padding-top:46px;padding-bottom:50px}
+.travel-about-page .breadcrumb{margin:0 0 28px;color:rgba(255,255,255,.8);font-size:14px}
+.travel-about-page .breadcrumb a{color:#fff;text-decoration:none}
+.travel-about-page .breadcrumb-item.active{color:rgba(255,255,255,.82)}
+.travel-about-page .about-hero .eyebrow{font-size:12px;letter-spacing:1.6px;color:#eed8bf;margin-bottom:13px}
+.travel-about-page .about-hero h1{max-width:660px;font:800 clamp(48px,5vw,56px)/1.12 'Plus Jakarta Sans',sans-serif;letter-spacing:-2.8px;margin:0 0 15px}
+.travel-about-page .about-hero h1 em{font-style:normal;color:#f1a16d}
+.travel-about-page .about-hero-description{max-width:470px;margin:0;color:rgba(255,255,255,.93);font-size:18px;line-height:1.65}
+.travel-about-page .about-hero-link{display:inline-flex;align-items:center;gap:10px;margin-top:24px;color:#fff;text-decoration:none;font:700 15px/1.5 'Plus Jakarta Sans',sans-serif}
+.travel-about-page .about-hero-link i{color:#f1a16d}
+.travel-about-page .about-hero-caption,.travel-about-page .about-banner-caption{position:absolute;right:max(calc((100vw - 1140px)/2 + 15px),4%);bottom:18px;color:rgba(255,255,255,.83);font-size:10px;font-weight:700;letter-spacing:1.5px}
+.travel-about-page .about-highlights{padding:92px 0 86px;background:#fffdf8}
+.travel-about-page .about-story-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);align-items:center;gap:64px}
+.travel-about-page .about-story-copy .eyebrow,.travel-about-page .about-section-heading .eyebrow,.travel-about-page .about-fleet .eyebrow{color:#66866b;font-size:12px;letter-spacing:1.6px;margin-bottom:12px}
+.travel-about-page .about-story-copy h2,.travel-about-page .about-section-heading h2{color:#214e3d;font:800 clamp(36px,4vw,44px)/1.18 'Plus Jakarta Sans',sans-serif;letter-spacing:-1.8px;margin:0 0 16px}
+.travel-about-page .about-story-lead{max-width:575px;color:#5e6c63;font-size:17px;line-height:1.75;margin:0 0 22px}
+.travel-about-page .about-text-link{display:inline-flex;align-items:center;gap:9px;color:#214e3d;text-decoration:none;font:700 15px/1.5 'Plus Jakarta Sans',sans-serif}
+.travel-about-page .about-text-link i{color:#e88b45}
+.travel-about-page .about-story-photo{position:relative;margin:0}
+.travel-about-page .about-story-photo img{display:block;width:100%;aspect-ratio:16/11;object-fit:cover;border-radius:8px}
+.travel-about-page .about-story-photo figcaption{position:absolute;left:15px;right:15px;bottom:14px;width:max-content;max-width:calc(100% - 30px);padding:9px 12px;border-radius:4px;background:rgba(255,253,248,.94);color:#42564a;font-size:13px;font-weight:600}
+.travel-about-page .about-values-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:55px}
+.travel-about-page .about-value-card{position:relative;min-height:210px;padding:26px 25px 24px;border:1px solid #e8e7de;border-radius:7px;background:#fff}
+.travel-about-page .about-value-icon{display:grid;place-items:center;width:46px;height:46px;margin-bottom:19px;border-radius:50%;background:#eaf0e7;color:#214e3d;font-size:18px}
+.travel-about-page .about-value-number{position:absolute;right:22px;top:22px;color:#b9c7b7;font:700 13px 'Plus Jakarta Sans',sans-serif;letter-spacing:1px}
+.travel-about-page .about-value-card h3{margin:0 0 8px;color:#214e3d;font:700 21px/1.35 'Plus Jakarta Sans',sans-serif}
+.travel-about-page .about-value-card p{max-width:310px;margin:0;color:#657269;font-size:16px;line-height:1.65}
+.travel-about-page .about-banner{position:relative;min-height:330px;display:flex;align-items:center;overflow:hidden;background:#173a2e;color:#fff}
+.travel-about-page .about-banner-image{position:absolute;inset:0;background:url('../images/vehicle-coastline.png') 58% 54%/cover no-repeat}
+.travel-about-page .about-banner-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,45,35,.86) 0%,rgba(15,45,35,.63) 42%,rgba(15,45,35,.2) 75%,rgba(15,45,35,.1) 100%)}
+.travel-about-page .about-banner-content{position:relative;z-index:1;padding-top:50px;padding-bottom:50px}
+.travel-about-page .about-banner-content .eyebrow{font-size:12px;letter-spacing:1.6px;color:#efc9a6;margin-bottom:14px}
+.travel-about-page .about-banner blockquote{margin:0;color:#fff;font:700 clamp(34px,4.2vw,48px)/1.2 'Plus Jakarta Sans',sans-serif;letter-spacing:-1.7px}
+.travel-about-page .about-banner blockquote em{color:#f1a16d;font-style:normal}
+.travel-about-page .about-banner-rule{display:block;width:54px;height:2px;margin:20px 0 13px;background:#e88b45}
+.travel-about-page .about-banner-content>p:last-child{margin:0;color:rgba(255,255,255,.82);font-size:12px;font-weight:700;letter-spacing:1.45px}
+.travel-about-page .about-journey{padding:91px 0 96px;background:#f7f5ed}
+.travel-about-page .about-section-heading{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:35px}
+.travel-about-page .about-section-heading h2{margin:0}
+.travel-about-page .about-section-heading>p{max-width:415px;margin:0;color:#68756c;font-size:17px;line-height:1.65}
+.travel-about-page .journey-timeline{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:23px}
+.travel-about-page .journey-timeline::before{position:absolute;top:171px;left:16.6%;right:16.6%;height:2px;background:#d9dfd4;content:''}
+.travel-about-page .journey-card{position:relative;z-index:1;min-width:0;padding:0 0 4px}
+.travel-about-page .journey-card-image{position:relative;aspect-ratio:16/10;margin-bottom:23px;border-radius:7px;overflow:hidden;background:#e7ebe4}
+.travel-about-page .journey-card-image img{display:block;width:100%;height:100%;object-fit:cover}
+.travel-about-page .journey-number{position:absolute;right:13px;bottom:13px;display:grid;place-items:center;width:43px;height:43px;border:3px solid #f7f5ed;border-radius:50%;background:#214e3d;color:#fff;font:700 13px 'Plus Jakarta Sans',sans-serif}
+.travel-about-page .journey-kicker{margin:0 0 8px;color:#73866f;font-size:12px;font-weight:700;letter-spacing:1.35px}
+.travel-about-page .journey-card h3{margin:0 0 9px;color:#214e3d;font:700 22px/1.35 'Plus Jakarta Sans',sans-serif}
+.travel-about-page .journey-card>p:last-child{max-width:370px;margin:0;color:#68756c;font-size:16px;line-height:1.65}
+.travel-about-page .about-fleet{padding:91px 0 98px;background:#fffdf8}
+.travel-about-page .fleet-heading{margin-bottom:35px}
+.travel-about-page .fleet-heading-side{max-width:370px}
+.travel-about-page .fleet-heading-side>p{margin:0 0 8px;color:#68756c;font-size:16px;line-height:1.6}
+.travel-about-page .about-fleet-grid{align-items:stretch}
+.travel-about-page .about-fleet-grid>div{display:flex}
+.travel-about-page .travel-car-card{height:100%;display:flex;flex:1;flex-direction:column}
+.travel-about-page .travel-car-photo{aspect-ratio:16/10;height:auto;flex:none}
+.travel-about-page .travel-car-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.travel-about-page .travel-car-body{display:flex;flex:1;flex-direction:column}
+.travel-about-page .travel-car-heading{min-height:108px}
+.travel-about-page .travel-car-actions{min-height:42px;margin-top:auto}
+.travel-about-page .fleet-bottom-link{display:flex;justify-content:center;margin-top:34px}
+.travel-about-page .fleet-bottom-link .btn{min-height:48px;font-size:15px}
+.travel-about-page .about-cta{padding:54px 0;background:#214e3d;color:#fff}
+.travel-about-page .about-cta-inner{display:flex;justify-content:space-between;align-items:center;gap:30px}
+.travel-about-page .about-cta .eyebrow{margin:0 0 9px;color:#efc9a6;font-size:12px;letter-spacing:1.4px}
+.travel-about-page .about-cta h2{margin:0 0 8px;color:#fff;font:800 clamp(30px,3.5vw,40px)/1.2 'Plus Jakarta Sans',sans-serif;letter-spacing:-1.3px}
+.travel-about-page .about-cta p:not(.eyebrow){margin:0;color:#d4ded5;font-size:16px;line-height:1.6}
+.travel-about-page .about-cta .btn{flex:none;min-height:50px;padding:14px 20px;font-size:15px}
+@media(max-width:991.98px){
+ .travel-about-page .about-hero{min-height:420px;background-position:62% center}
+ .travel-about-page .about-story-grid{gap:38px}
+ .travel-about-page .about-values-grid{gap:15px}
+ .travel-about-page .about-value-card{padding:22px 20px;min-height:225px}
+ .travel-about-page .journey-timeline{gap:16px}
+ .travel-about-page .journey-timeline::before{top:146px}
+ .travel-about-page .journey-card h3{font-size:20px}
+ .travel-about-page .travel-car-heading{min-height:112px}
+}
+@media(max-width:767.98px){
+ .travel-about-page .about-hero{min-height:470px;align-items:flex-start;background-position:68% center}
+ .travel-about-page .about-hero-content{padding-top:33px;padding-bottom:52px}
+ .travel-about-page .breadcrumb{margin-bottom:25px}
+ .travel-about-page .about-hero h1{max-width:520px;font-size:48px;letter-spacing:-2.3px}
+ .travel-about-page .about-hero-description{max-width:390px;font-size:17px}
+ .travel-about-page .about-hero-caption,.travel-about-page .about-banner-caption{right:18px;font-size:9px}
+ .travel-about-page .about-highlights,.travel-about-page .about-journey,.travel-about-page .about-fleet{padding:66px 0 70px}
+ .travel-about-page .about-story-grid{grid-template-columns:1fr;gap:27px}
+ .travel-about-page .about-story-copy h2,.travel-about-page .about-section-heading h2{font-size:36px}
+ .travel-about-page .about-story-lead{font-size:16px}
+ .travel-about-page .about-story-photo{max-width:620px}
+ .travel-about-page .about-story-photo img{aspect-ratio:16/10}
+ .travel-about-page .about-values-grid{margin-top:30px;grid-template-columns:1fr;gap:12px}
+ .travel-about-page .about-value-card{min-height:0;padding:19px 20px 20px;display:grid;grid-template-columns:48px 1fr;column-gap:14px;align-items:center}
+ .travel-about-page .about-value-icon{grid-row:span 2;margin:0}
+ .travel-about-page .about-value-number{top:12px;right:14px;font-size:11px}
+ .travel-about-page .about-value-card h3{font-size:19px;margin:0 28px 3px 0}
+ .travel-about-page .about-value-card p{grid-column:2;font-size:15px}
+ .travel-about-page .about-banner{min-height:300px}
+ .travel-about-page .about-banner-image{background-position:61% center}
+ .travel-about-page .about-banner-shade{background:linear-gradient(90deg,rgba(15,45,35,.84),rgba(15,45,35,.5) 65%,rgba(15,45,35,.22))}
+ .travel-about-page .about-banner-content{padding-top:43px;padding-bottom:45px}
+ .travel-about-page .about-section-heading{display:block;margin-bottom:27px}
+ .travel-about-page .about-section-heading>p{margin-top:13px;font-size:16px}
+ .travel-about-page .journey-timeline{grid-template-columns:1fr;gap:22px}
+ .travel-about-page .journey-timeline::before{top:28px;bottom:45px;left:20px;right:auto;width:2px;height:auto}
+ .travel-about-page .journey-card{display:grid;grid-template-columns:100px 1fr;column-gap:17px;align-items:center;min-height:118px}
+ .travel-about-page .journey-card-image{grid-row:1/4;width:100px;height:100px;aspect-ratio:1;margin:0;border-radius:6px}
+ .travel-about-page .journey-number{right:5px;bottom:5px;width:31px;height:31px;border-width:2px;font-size:11px}
+ .travel-about-page .journey-kicker{align-self:end;font-size:11px;margin:0 0 4px}
+ .travel-about-page .journey-card h3{align-self:center;font-size:20px;margin:0 0 4px}
+ .travel-about-page .journey-card>p:last-child{align-self:start;font-size:15px;line-height:1.5}
+ .travel-about-page .fleet-heading-side{margin-top:12px}
+ .travel-about-page .travel-car-heading{min-height:108px}
+ .travel-about-page .about-cta-inner{align-items:flex-start;flex-direction:column;gap:20px}
+ .travel-about-page .about-cta{padding:43px 0}
+}
+@media(max-width:575.98px){
+ .travel-about-page .about-hero{min-height:480px;background-color:#214e3d;background-image:linear-gradient(180deg,rgba(33,78,61,.08) 0%,rgba(33,78,61,.12) 62%,rgba(33,78,61,.2) 100%),url('../images/hero-adventure.png');background-size:100% 100%,auto 58%;background-position:center,66% bottom;background-repeat:no-repeat}
+ .travel-about-page .about-hero::after{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(22,55,42,.96) 0%,rgba(22,55,42,.8) 48%,rgba(22,55,42,.22) 100%);content:''}
+ .travel-about-page .about-hero-content{z-index:2}
+ .travel-about-page .about-hero-caption{z-index:2}
+ .travel-about-page .about-hero h1{font-size:42px;letter-spacing:-2px}
+ .travel-about-page .about-hero-description{font-size:16px}
+ .travel-about-page .about-hero-link{margin-top:18px}
+ .travel-about-page .about-story-copy h2,.travel-about-page .about-section-heading h2{font-size:32px;letter-spacing:-1.3px}
+ .travel-about-page .about-value-card h3{font-size:18px}
+ .travel-about-page .journey-card{grid-template-columns:82px 1fr;column-gap:13px;min-height:103px}
+ .travel-about-page .journey-card-image{width:82px;height:82px}
+ .travel-about-page .journey-number{width:27px;height:27px;font-size:10px}
+ .travel-about-page .journey-card h3{font-size:18px}
+ .travel-about-page .journey-card>p:last-child{font-size:14px}
+ .travel-about-page .about-fleet-grid>div{width:100%}
+ .travel-about-page .travel-car-heading{min-height:90px}
+ .travel-about-page .travel-car-heading h3{font-size:22px}
+ .travel-about-page .about-banner blockquote{font-size:34px}
+}

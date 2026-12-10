@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "dataset": "car-rental-demo",
+  "entity": "vehicle-types",
+  "currency": "USD",
+  "notes": [
+    "Portable demo data for an importer to map to the target application's schema.",
+    "Prices are illustrative test values, not market quotes.",
+    "Image paths are planned asset locations; image files are not included."
+  ],
+  "vehicleTypes": [
+    {
+      "slug": "economy",
+      "name": "Economy",
+      "shortDescription": "Nissan Versa, Kia Rio, Mitsubishi Mirage G4 or similar.",
+      "description": "Affordable, fuel-efficient and easy to drive. Perfect for city trips, daily commutes and budget-conscious travelers.",
+      "specifications": {
+        "passengers": 5,
+        "luggageCapacity": 2,
+        "doors": 4,
+        "transmission": "Automatic",
+        "dailyMileage": "Unlimited"
+      },
+      "pricing": { "perDay": 39, "perHour": 6 },
+      "features": ["Air conditioning", "Automatic transmission", "Bluetooth connectivity", "USB charging", "Fuel-efficient"],
+      "featured": true,
+      "sortOrder": 1,
+      "representativeModels": ["Nissan Versa", "Kia Rio", "Mitsubishi Mirage G4"],
+      "images": [
+        { "slug": "nissan-versa", "label": "Nissan Versa", "role": "vehicle", "source": "images/source/economy/nissan-versa.png", "resized": "images/resized/economy/nissan-versa.webp" },
+        { "slug": "kia-rio", "label": "Kia Rio", "role": "vehicle", "source": "images/source/economy/kia-rio.png", "resized": "images/resized/economy/kia-rio.webp" },
+        { "slug": "mitsubishi-mirage-g4", "label": "Mitsubishi Mirage G4", "role": "vehicle", "source": "images/source/economy/mitsubishi-mirage-g4.png", "resized": "images/resized/economy/mitsubishi-mirage-g4.webp" },
+        { "slug": "interior", "label": "Representative interior", "role": "interior", "source": "images/source/economy/interior.png", "resized": "images/resized/economy/interior.webp" }
+      ]
+    },
+    {
+      "slug": "standard",
+      "name": "Standard",
+      "shortDescription": "Toyota Camry, Honda Accord, Hyundai Sonata or similar.",
+      "description": "Enjoy a comfortable and spacious ride with excellent driving performance, ideal for business trips and family vacations.",
+      "specifications": {
+        "passengers": 5,
+        "luggageCapacity": 3,
+        "doors": 4,
+        "transmission": "Automatic",
+        "dailyMileage": "Unlimited"
+      },
+      "pricing": { "perDay": 55, "perHour": 8 },
+      "features": ["Air conditioning", "Automatic transmission", "Bluetooth connectivity", "USB charging", "Cruise control", "Rearview camera"],
+      "featured": false,
+      "sortOrder": 2,
+      "representativeModels": ["Toyota Camry", "Honda Accord", "Hyundai Sonata"],
+      "images": [
+        { "slug": "toyota-camry", "label": "Toyota Camry", "role": "vehicle", "source": "images/source/standard/toyota-camry.png", "resized": "images/resized/standard/toyota-camry.webp" },
+        { "slug": "honda-accord", "label": "Honda Accord", "role": "vehicle", "source": "images/source/standard/honda-accord.png", "resized": "images/resized/standard/honda-accord.webp" },
+        { "slug": "hyundai-sonata", "label": "Hyundai Sonata", "role": "vehicle", "source": "images/source/standard/hyundai-sonata.png", "resized": "images/resized/standard/hyundai-sonata.webp" },
+        { "slug": "interior", "label": "Representative interior", "role": "interior", "source": "images/source/standard/interior.png", "resized": "images/resized/standard/interior.webp" }
+      ]
+    },
+    {
+      "slug": "compact-suv",
+      "name": "Compact SUV",
+      "shortDescription": "Toyota RAV4, Honda CR-V, Nissan Rogue or similar.",
+      "description": "A versatile SUV offering generous cargo space, everyday comfort and the flexibility to explore beyond the city.",
+      "specifications": {
+        "passengers": 5,
+        "luggageCapacity": 3,
+        "doors": 4,
+        "transmission": "Automatic",
+        "dailyMileage": "Unlimited"
+      },
+      "pricing": { "perDay": 69, "perHour": 10 },
+      "features": ["Air conditioning", "Automatic transmission", "Bluetooth connectivity", "USB charging", "Rearview camera", "Foldable rear seats"],
+      "featured": true,
+      "sortOrder": 3,
+      "representativeModels": ["Toyota RAV4", "Honda CR-V", "Nissan Rogue"],
+      "images": [
+        { "slug": "toyota-rav4", "label": "Toyota RAV4", "role": "vehicle", "source": "images/source/compact-suv/toyota-rav4.png", "resized": "images/resized/compact-suv/toyota-rav4.webp" },
+        { "slug": "honda-crv", "label": "Honda CR-V", "role": "vehicle", "source": "images/source/compact-suv/honda-crv.png", "resized": "images/resized/compact-suv/honda-crv.webp" },
+        { "slug": "nissan-rogue", "label": "Nissan Rogue", "role": "vehicle", "source": "images/source/compact-suv/nissan-rogue.png", "resized": "images/resized/compact-suv/nissan-rogue.webp" },
+        { "slug": "interior", "label": "Representative interior", "role": "interior", "source": "images/source/compact-suv/interior.png", "resized": "images/resized/compact-suv/interior.webp" }
+      ]
+    },
+    {
+      "slug": "full-size-suv",
+      "name": "Full-size SUV",
+      "shortDescription": "Chevrolet Tahoe, GMC Yukon, Ford Expedition or similar.",
+      "description": "Spacious and powerful, with comfortable seating for larger groups and plenty of room for luggage on extended road trips.",
+      "specifications": {
+        "passengers": 7,
+        "luggageCapacity": 4,
+        "doors": 4,
+        "transmission": "Automatic",
+        "dailyMileage": 200,
+        "dailyMileageUnit": "miles"
+      },
+      "pricing": { "perDay": 109, "perHour": 16 },
+      "features": ["Air conditioning", "Automatic transmission", "Bluetooth connectivity", "USB charging", "Rearview camera", "Three-row seating"],
+      "featured": false,
+      "sortOrder": 4,
+      "representativeModels": ["Chevrolet Tahoe", "GMC Yukon", "Ford Expedition"],
+      "images": [
+        { "slug": "chevrolet-tahoe", "label": "Chevrolet Tahoe", "role": "vehicle", "source": "images/source/full-size-suv/chevrolet-tahoe.png", "resized": "images/resized/full-size-suv/chevrolet-tahoe.webp" },
+        { "slug": "gmc-yukon", "label": "GMC Yukon", "role": "vehicle", "source": "images/source/full-size-suv/gmc-yukon.png", "resized": "images/resized/full-size-suv/gmc-yukon.webp" },
+        { "slug": "ford-expedition", "label": "Ford Expedition", "role": "vehicle", "source": "images/source/full-size-suv/ford-expedition.png", "resized": "images/resized/full-size-suv/ford-expedition.webp" },
+        { "slug": "interior", "label": "Representative interior", "role": "interior", "source": "images/source/full-size-suv/interior.png", "resized": "images/resized/full-size-suv/interior.webp" }
+      ]
+    },
+    {
+      "slug": "minivan",
+      "name": "Minivan",
+      "shortDescription": "Chrysler Pacifica, Honda Odyssey, Kia Carnival or similar.",
+      "description": "Designed for family adventures and group travel, with flexible seating, convenient sliding doors and practical storage space.",
+      "specifications": {
+        "passengers": 7,
+        "luggageCapacity": 4,
+        "doors": 4,
+        "transmission": "Automatic",
+        "dailyMileage": "Unlimited"
+      },
+      "pricing": { "perDay": 89, "perHour": 13 },
+      "features": ["Air conditioning", "Automatic transmission", "Bluetooth connectivity", "USB charging", "Power sliding doors", "Foldable rear seats"],
+      "featured": false,
+      "sortOrder": 5,
+      "representativeModels": ["Chrysler Pacifica", "Honda Odyssey", "Kia Carnival"],
+      "images": [
+        { "slug": "chrysler-pacifica", "label": "Chrysler Pacifica", "role": "vehicle", "source": "images/source/minivan/chrysler-pacifica.png", "resized": "images/resized/minivan/chrysler-pacifica.webp" },
+        { "slug": "honda-odyssey", "label": "Honda Odyssey", "role": "vehicle", "source": "images/source/minivan/honda-odyssey.png", "resized": "images/resized/minivan/honda-odyssey.webp" },
+        { "slug": "kia-carnival", "label": "Kia Carnival", "role": "vehicle", "source": "images/source/minivan/kia-carnival.png", "resized": "images/resized/minivan/kia-carnival.webp" },
+        { "slug": "interior", "label": "Representative interior", "role": "interior", "source": "images/source/minivan/interior.png", "resized": "images/resized/minivan/interior.webp" }
+      ]
+    },
+    {
+      "slug": "luxury",
+      "name": "Luxury",
+      "shortDescription": "BMW 5 Series, Mercedes-Benz E-Class, Audi A6 or similar.",
+      "description": "Experience refined comfort, sophisticated styling and premium driving performance for business travel and special occasions.",
+      "specifications": {
+        "passengers": 5,
+        "luggageCapacity": 3,
+        "doors": 4,
+        "transmission": "Automatic",
+        "dailyMileage": 150,
+        "dailyMileageUnit": "miles"
+      },
+      "pricing": { "perDay": 149, "perHour": 22 },
+      "features": ["Leather-trimmed seating", "Automatic transmission", "Dual-zone climate control", "Bluetooth connectivity", "USB charging", "Premium sound system"],
+      "featured": true,
+      "sortOrder": 6,
+      "representativeModels": ["BMW 5 Series", "Mercedes-Benz E-Class", "Audi A6"],
+      "images": [
+        { "slug": "bmw-5-series", "label": "BMW 5 Series", "role": "vehicle", "source": "images/source/luxury/bmw-5-series.png", "resized": "images/resized/luxury/bmw-5-series.webp" },
+        { "slug": "mercedes-benz-e-class", "label": "Mercedes-Benz E-Class", "role": "vehicle", "source": "images/source/luxury/mercedes-benz-e-class.png", "resized": "images/resized/luxury/mercedes-benz-e-class.webp" },
+        { "slug": "audi-a6", "label": "Audi A6", "role": "vehicle", "source": "images/source/luxury/audi-a6.png", "resized": "images/resized/luxury/audi-a6.webp" },
+        { "slug": "interior", "label": "Representative interior", "role": "interior", "source": "images/source/luxury/interior.png", "resized": "images/resized/luxury/interior.webp" }
+      ]
+    }
+  ]
+}

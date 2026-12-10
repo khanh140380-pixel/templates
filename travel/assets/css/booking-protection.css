@@ -1,0 +1,77 @@
+/* Page-specific Booking Step 4 styles. Shared Header, progress and base booking styles remain untouched. */
+.travel-booking-protection-page .travel-booking-protection-main{padding-top:7px;padding-bottom:clamp(52px,7vw,86px)}
+.travel-booking-protection-page .booking-progress{margin-bottom:28px}
+.travel-booking-protection-page .protection-layout{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(320px,1fr);align-items:start;gap:26px}
+.travel-booking-protection-page .protection-column{min-width:0}
+.travel-booking-protection-page .protection-section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin:0 0 18px}
+.travel-booking-protection-page .protection-section-heading>div{min-width:0}
+.travel-booking-protection-page .protection-section-heading .eyebrow{margin:0 0 6px;color:#9b6943;font-size:12px;font-weight:800;letter-spacing:.11em}
+.travel-booking-protection-page .protection-section-heading h2{margin:0 0 6px;color:#214e3d;font:800 clamp(28px,3vw,34px)/1.2 "Plus Jakarta Sans",sans-serif;letter-spacing:-.8px}
+.travel-booking-protection-page .protection-section-heading p{margin:0;color:#647168;font-size:15px;line-height:1.55}
+.travel-booking-protection-page .protection-count{flex:none;padding:7px 11px;border:1px solid #dce4da;border-radius:999px;background:#fff;color:#526158;font-size:12px;font-weight:800;letter-spacing:.06em}
+.travel-booking-protection-page .protection-count i{margin-right:5px;color:#214e3d}
+.travel-booking-protection-page .protection-options{display:grid;gap:12px}
+.travel-booking-protection-page .protection-options[hidden]{display:none}
+.travel-booking-protection-page .protection-card{display:grid;grid-template-columns:22px 44px minmax(0,1fr);align-items:start;gap:13px;min-width:0;padding:18px;border:1px solid #e2e7df;border-radius:13px;background:#fff;box-shadow:0 5px 17px rgba(38,51,45,.035);cursor:pointer;transition:border-color .18s ease,box-shadow .18s ease,background .18s ease}
+.travel-booking-protection-page .protection-card:hover{border-color:#a6b9a8}
+.travel-booking-protection-page .protection-card.is-selected{border-color:#214e3d;background:#fcfdfb;box-shadow:0 0 0 2px rgba(33,78,61,.09),0 8px 22px rgba(38,51,45,.055)}
+.travel-booking-protection-page .protection-card>input{width:18px;height:18px;margin:4px 0 0;accent-color:#214e3d;cursor:pointer}
+.travel-booking-protection-page .protection-card-icon{display:grid;width:44px;height:44px;place-items:center;border-radius:12px;background:#eff4ed;color:#214e3d;font-size:18px}
+.travel-booking-protection-page .protection-card.is-selected .protection-card-icon{background:#e5eee4}
+.travel-booking-protection-page .protection-card-copy{display:block;min-width:0}
+.travel-booking-protection-page .protection-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin:0 0 7px}
+.travel-booking-protection-page .protection-card-heading{display:flex;align-items:center;flex-wrap:wrap;gap:8px;min-width:0}
+.travel-booking-protection-page .protection-card-heading h3{margin:0;color:#214e3d;font:700 19px/1.35 "Plus Jakarta Sans",sans-serif;overflow-wrap:anywhere}
+.travel-booking-protection-page .protection-selected-badge{display:inline-flex;align-items:center;gap:4px;padding:3px 7px;border-radius:999px;background:#214e3d;color:#fff;font-size:11px;font-weight:800;line-height:1.35}
+.travel-booking-protection-page .protection-price{display:flex;flex:none;flex-direction:column;align-items:flex-end;gap:2px;color:#6f7c73;text-align:right}
+.travel-booking-protection-page .protection-price strong{color:#26332d;font:800 18px/1.25 "Plus Jakarta Sans",sans-serif;white-space:nowrap}
+.travel-booking-protection-page .protection-price small{font-size:12px;line-height:1.35}
+.travel-booking-protection-page .protection-card-copy>p{margin:0 0 9px;color:#68756d;font-size:14px;line-height:1.5}
+.travel-booking-protection-page .protection-card-copy ul{display:grid;gap:5px;margin:0;padding:0;list-style:none}
+.travel-booking-protection-page .protection-card-copy li{display:flex;align-items:flex-start;gap:8px;color:#536158;font-size:13px;line-height:1.45}
+.travel-booking-protection-page .protection-card-copy li i{flex:none;margin-top:3px;color:#638166;font-size:11px}
+.travel-booking-protection-page .protection-empty{padding:35px 22px;border:1px dashed #cfd9cd;border-radius:13px;background:#fff;text-align:center}
+.travel-booking-protection-page .protection-empty[hidden]{display:none}
+.travel-booking-protection-page .protection-empty>span{display:grid;width:48px;height:48px;place-items:center;margin:0 auto 12px;border-radius:50%;background:#eef3ec;color:#214e3d;font-size:19px}
+.travel-booking-protection-page .protection-empty h3{margin:0 0 6px;color:#214e3d;font:700 20px/1.35 "Plus Jakarta Sans",sans-serif}
+.travel-booking-protection-page .protection-empty p{margin:0;color:#68756d;font-size:15px;line-height:1.55}
+.travel-booking-protection-page .protection-sample-note{display:flex;align-items:flex-start;gap:9px;margin:14px 0 20px;color:#748078;font-size:12px;line-height:1.5}
+.travel-booking-protection-page .protection-sample-note i{flex:none;margin-top:3px;color:#9b6943}
+.travel-booking-protection-page .voucher-panel{padding:17px 18px;border:1px solid #e5e7de;border-radius:13px;background:#fbfaf5}
+.travel-booking-protection-page .voucher-heading{display:flex;align-items:center;gap:11px;margin-bottom:12px}
+.travel-booking-protection-page .voucher-icon{display:grid;width:40px;height:40px;flex:0 0 40px;place-items:center;border-radius:11px;background:#eef3ec;color:#214e3d;font-size:16px}
+.travel-booking-protection-page .voucher-heading h2{margin:0 0 3px;color:#26332d;font:700 17px/1.35 "Plus Jakarta Sans",sans-serif}
+.travel-booking-protection-page .voucher-heading p{margin:0;color:#6e7a72;font-size:13px;line-height:1.45}
+.travel-booking-protection-page .voucher-entry{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:9px}
+.travel-booking-protection-page .voucher-entry[hidden],.travel-booking-protection-page .voucher-applied[hidden]{display:none}
+.travel-booking-protection-page .voucher-entry input{width:100%;min-width:0;height:48px;padding:0 13px;border:1px solid #d9e0d7;border-radius:8px;background:#fff;color:#26332d;font:500 15px/1.3 "DM Sans",sans-serif;outline:0;transition:border-color .18s ease,box-shadow .18s ease}
+.travel-booking-protection-page .voucher-entry input::placeholder{color:#89938c}
+.travel-booking-protection-page .voucher-entry input:focus{border-color:#214e3d;box-shadow:0 0 0 3px rgba(33,78,61,.11)}
+.travel-booking-protection-page .voucher-entry input[aria-invalid="true"]{border-color:#b5483d;box-shadow:0 0 0 3px rgba(181,72,61,.09)}
+.travel-booking-protection-page .voucher-apply{min-height:48px;padding:10px 16px;border:1px solid #214e3d;border-radius:8px;background:#fff;color:#214e3d;font:700 14px/1.3 "DM Sans",sans-serif;cursor:pointer}
+.travel-booking-protection-page .voucher-apply:hover{background:#edf4ed}
+.travel-booking-protection-page .voucher-feedback{margin-top:8px;color:#637168;font-size:12px;line-height:1.45}
+.travel-booking-protection-page .voucher-feedback[hidden]{display:none}
+.travel-booking-protection-page .voucher-feedback.is-error{color:#a63830}
+.travel-booking-protection-page .voucher-applied{display:flex;align-items:center;gap:10px;padding:11px 12px;border:1px solid #b7cbb8;border-radius:9px;background:#f6faf5}
+.travel-booking-protection-page .voucher-applied-icon{display:grid;width:34px;height:34px;flex:0 0 34px;place-items:center;border-radius:50%;background:#e6f0e5;color:#214e3d}
+.travel-booking-protection-page .voucher-applied>span:nth-child(2){display:grid;min-width:0;gap:2px;flex:1}
+.travel-booking-protection-page .voucher-applied strong{color:#214e3d;font-size:14px;overflow-wrap:anywhere}
+.travel-booking-protection-page .voucher-applied small{color:#6e7a72;font-size:12px;line-height:1.4}
+.travel-booking-protection-page .voucher-remove{padding:7px 9px;border:1px solid #d4dfd3;border-radius:7px;background:#fff;color:#526158;font:700 13px/1.3 "DM Sans",sans-serif;cursor:pointer}
+.travel-booking-protection-page .voucher-remove:hover{border-color:#214e3d;color:#214e3d}
+.travel-booking-protection-page .protection-navigation{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:20px}
+.travel-booking-protection-page .protection-back-link{display:inline-flex;align-items:center;gap:8px;color:#526158;font-size:14px;font-weight:700;text-decoration:none}
+.travel-booking-protection-page .protection-back-link:hover{color:#214e3d}
+.travel-booking-protection-page .protection-back-link i{color:#e88b45}
+.travel-booking-protection-page .protection-continue{display:inline-flex;min-height:50px;align-items:center;justify-content:center;padding:12px 20px;border:0;border-radius:9px;background:#e88b45;color:#26332d;font:700 15px/1.3 "DM Sans",sans-serif;box-shadow:0 7px 16px rgba(232,139,69,.17)}
+.travel-booking-protection-page .protection-continue:hover:not(:disabled),.travel-booking-protection-page .protection-continue:focus-visible:not(:disabled){background:#db7e37;color:#26332d}
+.travel-booking-protection-page .protection-continue:disabled{background:#e2e6e1;color:#77827a;box-shadow:none;cursor:not-allowed;opacity:1}
+.travel-booking-protection-page .protection-continue-requirement{margin:9px 0 0;color:#70553e;font-size:13px;line-height:1.45;text-align:right}
+.travel-booking-protection-page .protection-continue-requirement[hidden]{display:none}
+.travel-booking-protection-page .travel-booking-summary{min-width:0}
+@media(min-width:992px) and (min-height:850px){.travel-booking-protection-page .travel-booking-summary{position:sticky;top:24px}}
+@media(max-width:1199.98px){.travel-booking-protection-page .protection-layout{grid-template-columns:minmax(0,1.55fr) minmax(305px,1fr);gap:20px}.travel-booking-protection-page .protection-card{padding:15px}}
+@media(max-width:991.98px){.travel-booking-protection-page .protection-layout{grid-template-columns:1fr;gap:22px}.travel-booking-protection-page .travel-booking-summary{position:static;top:auto}}
+@media(max-width:767.98px){.travel-booking-protection-page .travel-booking-protection-main{padding-top:4px}.travel-booking-protection-page .booking-progress{margin-bottom:22px}.travel-booking-protection-page .protection-section-heading{align-items:flex-start}.travel-booking-protection-page .protection-section-heading h2{font-size:29px}.travel-booking-protection-page .protection-section-heading p{font-size:14px}.travel-booking-protection-page .protection-card{grid-template-columns:20px 40px minmax(0,1fr);gap:10px;padding:14px}.travel-booking-protection-page .protection-card-icon{width:40px;height:40px;font-size:16px}.travel-booking-protection-page .protection-card-heading h3{font-size:17px}.travel-booking-protection-page .protection-card-copy>p{font-size:14px}.travel-booking-protection-page .protection-card-copy li{font-size:12px}.travel-booking-protection-page .protection-navigation{gap:10px}.travel-booking-protection-page .protection-continue{min-height:48px;padding:11px 15px}}
+@media(max-width:575.98px){.travel-booking-protection-page .protection-section-heading{flex-direction:column;gap:10px}.travel-booking-protection-page .protection-count{align-self:flex-start}.travel-booking-protection-page .protection-card{grid-template-columns:18px minmax(0,1fr);gap:9px 10px;padding:14px}.travel-booking-protection-page .protection-card>input{grid-row:1;grid-column:1}.travel-booking-protection-page .protection-card-icon{display:none}.travel-booking-protection-page .protection-card-copy{grid-row:1;grid-column:2}.travel-booking-protection-page .protection-card-top{align-items:flex-start;flex-direction:column;gap:7px}.travel-booking-protection-page .protection-price{align-items:flex-start;text-align:left}.travel-booking-protection-page .protection-price small{display:inline}.travel-booking-protection-page .voucher-panel{padding:15px}.travel-booking-protection-page .voucher-entry{grid-template-columns:minmax(0,1fr)}.travel-booking-protection-page .voucher-apply{width:100%}.travel-booking-protection-page .protection-navigation{align-items:stretch;flex-direction:column-reverse}.travel-booking-protection-page .protection-back-link{justify-content:center;min-height:42px}.travel-booking-protection-page .protection-continue{width:100%}.travel-booking-protection-page .protection-continue-requirement{text-align:left}.travel-booking-protection-page .travel-booking-summary{padding:19px}.travel-booking-protection-page .travel-booking-summary .summary-vehicle>img{width:92px;height:64px;flex-basis:92px}.travel-booking-protection-page .travel-booking-summary .summary-trip-list dt{font-size:12px}.travel-booking-protection-page .travel-booking-summary .summary-trip-list dd{font-size:12px}.travel-booking-protection-page .travel-booking-summary .summary-edit-links{gap:12px}.travel-booking-protection-page .travel-booking-summary .summary-edit-links a{font-size:12px}}

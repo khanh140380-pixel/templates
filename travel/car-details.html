@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#214e3d">
+  <meta name="description" content="Explore the Trailblazer SUV and plan your next Roam Rentals road trip.">
+  <title>Trailblazer SUV — Roam Rentals</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/cars.css" rel="stylesheet">
+  <link href="assets/css/car-details.css" rel="stylesheet">
+</head>
+<body class="travel-cars-page travel-details-page">
+<header class="site-header">
+  <nav class="navbar navbar-expand-lg container py-3" aria-label="Main navigation">
+    <a class="navbar-brand brand" href="index.html" aria-label="Roam Rentals home"><span class="brand-mark"><i class="fa-solid fa-compass" aria-hidden="true"></i></span> roam<span class="brand-dot">.</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto gap-lg-4">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="cars.html" aria-current="page">Our fleet</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#why-us">Why Roam</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#how-it-works">How it works</a></li>
+      </ul>
+      <a class="nav-phone d-none d-lg-flex" href="tel:+18005550142"><i class="fa-solid fa-phone" aria-hidden="true"></i><span><small>Need a hand?</small><strong>+1 (800) 555-0142</strong></span></a>
+      <a class="btn btn-forest nav-cta" href="index.html#booking">Book a car <i class="fa-solid fa-arrow-right ms-2" aria-hidden="true"></i></a>
+    </div>
+  </nav>
+</header>
+<main>
+  <div class="container details-breadcrumb-wrap"><nav aria-label="Breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item"><a href="cars.html">Our Fleet</a></li><li class="breadcrumb-item active" aria-current="page" id="breadcrumbVehicle">Trailblazer SUV</li></ol></nav></div>
+  <section class="container vehicle-intro" aria-labelledby="vehicleTitle">
+    <div><span class="eyebrow" id="vehicleTypeLabel">READY FOR THE LONG WAY ROUND</span><h1 id="vehicleTitle">Trailblazer SUV</h1><p id="vehicleDescription">Room for the whole crew, with comfort for the winding miles.</p></div>
+  </section>
+
+  <section class="container details-layout" aria-label="Vehicle details and booking">
+    <div class="vehicle-information">
+      <div class="vehicle-gallery" aria-label="Vehicle photo gallery">
+        <button class="gallery-main" id="openPreview" type="button" aria-label="Open enlarged vehicle photo"><img id="mainVehicleImage" src="assets/images/vehicle-trailblazer.png" alt="Dark rental SUV on a scenic forest mountain road"><span class="gallery-expand"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i> View photos</span></button>
+        <div class="gallery-thumbnails" id="galleryThumbnails" aria-label="Choose a vehicle photo">
+          <button class="gallery-thumb is-active" type="button" data-image="assets/images/vehicle-trailblazer.png" data-alt="Dark Trailblazer SUV on a scenic forest mountain road" aria-label="View SUV exterior" aria-pressed="true"><img src="assets/images/vehicle-trailblazer.png" alt=""></button>
+          <button class="gallery-thumb" type="button" data-image="assets/images/vehicle-trailblazer-rear.png" data-alt="Rear three-quarter view of the Trailblazer SUV on a mountain road" aria-label="View rear exterior" aria-pressed="false"><img src="assets/images/vehicle-trailblazer-rear.png" alt=""></button>
+          <button class="gallery-thumb" type="button" data-image="assets/images/vehicle-trailblazer-interior.png" data-alt="Trailblazer SUV cabin, dashboard, and front seats" aria-label="View interior and dashboard" aria-pressed="false"><img src="assets/images/vehicle-trailblazer-interior.png" alt=""></button>
+          <button class="gallery-thumb" type="button" data-image="assets/images/vehicle-trailblazer-cargo.png" data-alt="Open cargo area of the Trailblazer SUV with luggage" aria-label="View cargo area" aria-pressed="false"><img src="assets/images/vehicle-trailblazer-cargo.png" alt=""></button>
+        </div>
+      </div>
+
+      <section class="details-block" aria-labelledby="specHeading"><div class="details-section-heading"><div><span class="eyebrow">THE DETAILS</span><h2 id="specHeading">Made for the miles ahead</h2></div><span class="vehicle-category-pill" id="vehicleCategory">SUV</span></div>
+        <div class="spec-grid">
+          <div class="spec-item"><i class="fa-solid fa-user-group" aria-hidden="true"></i><span><small>Passengers</small><strong id="specPassengers">5 people</strong></span></div>
+          <div class="spec-item"><i class="fa-solid fa-suitcase-rolling" aria-hidden="true"></i><span><small>Luggage</small><strong id="specLuggage">3 bags</strong></span></div>
+          <div class="spec-item"><i class="fa-solid fa-door-open" aria-hidden="true"></i><span><small>Doors</small><strong id="specDoors">5 doors</strong></span></div>
+          <div class="spec-item"><i class="fa-solid fa-gears" aria-hidden="true"></i><span><small>Transmission</small><strong id="specTransmission">Automatic</strong></span></div>
+          <div class="spec-item"><i class="fa-solid fa-gas-pump" aria-hidden="true"></i><span><small>Fuel</small><strong id="specFuel">Gas</strong></span></div>
+          <div class="spec-item"><i class="fa-solid fa-road" aria-hidden="true"></i><span><small>Mileage policy</small><strong>Set per vehicle</strong></span></div>
+        </div>
+      </section>
+      <section class="details-block about-block" aria-labelledby="aboutHeading"><span class="eyebrow">ROOM TO ROAM</span><h2 id="aboutHeading">A good fit for the scenic route</h2><p id="aboutDescription">Take the scenic route with room for everyone and everything. The Trailblazer SUV brings a relaxed, confident drive to weekend escapes, winding mountain roads, and all the stops along the way.</p><p>Settle in, make space for your bags, and let the good miles add up.</p></section>
+      <section class="details-block equipment-block" aria-labelledby="equipmentHeading"><span class="eyebrow">A LITTLE EXTRA COMFORT</span><h2 id="equipmentHeading">Vehicle features</h2><ul class="equipment-list"><li><i class="fa-solid fa-check" aria-hidden="true"></i> Bluetooth</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> USB charger</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Backup camera</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Apple CarPlay</li></ul></section>
+    </div>
+
+    <aside class="booking-card" aria-labelledby="bookingHeading"><div class="booking-card-top"><span class="eyebrow">YOUR NEXT ADVENTURE</span><h2 id="bookingHeading">Plan your trip</h2><div class="booking-price"><strong id="bookingPrice">$68</strong><span>/ day</span></div></div>
+      <form id="vehicleBookingForm" novalidate>
+        <div class="booking-field"><label for="pickupLocation">Pickup location</label><input id="pickupLocation" name="pickupLocation" type="text" placeholder="City, airport, or address" autocomplete="off" required></div>
+        <div class="booking-field"><label for="returnLocation">Return location <span>Optional</span></label><input id="returnLocation" name="returnLocation" type="text" placeholder="Same as pickup if left blank" autocomplete="off"></div>
+        <div class="booking-date-grid">
+          <div class="booking-field"><label for="pickupDate">Pickup date</label><input id="pickupDate" name="pickupDate" type="date" required></div>
+          <div class="booking-field"><label for="pickupTime">Pickup time</label><input id="pickupTime" name="pickupTime" type="time" required></div>
+          <div class="booking-field"><label for="returnDate">Return date</label><input id="returnDate" name="returnDate" type="date" required></div>
+          <div class="booking-field"><label for="returnTime">Return time</label><input id="returnTime" name="returnTime" type="time" required></div>
+        </div>
+        <button class="btn btn-forest booking-submit" type="submit">Book This Car <i class="fa-solid fa-arrow-right ms-2" aria-hidden="true"></i></button>
+        <p class="booking-feedback" id="bookingFeedback" role="status" aria-live="polite"></p>
+        <p class="booking-fineprint"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> No payment required to continue</p>
+      </form>
+    </aside>
+  </section>
+
+  <section class="related-section" aria-labelledby="relatedHeading"><div class="container"><div class="related-heading"><div><span class="eyebrow">MORE ROADS TO TAKE</span><h2 id="relatedHeading">More ways to explore</h2></div><a href="cars.html" class="related-all-link">See all cars <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div><div class="related-grid" id="relatedVehicles"></div></div></section>
+</main>
+<footer class="site-footer" id="contact"><div class="container"><div class="row gy-4 footer-main">
+  <div class="col-lg-4"><a class="brand footer-brand" href="index.html"><span class="brand-mark"><i class="fa-solid fa-compass" aria-hidden="true"></i></span> roam<span class="brand-dot">.</span></a><p>Good cars for the long way round.<br>Go find your somewhere.</p><div class="socials"><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a></div></div>
+  <div class="col-6 col-lg-2"><h4>Explore</h4><a href="index.html">Home</a><a href="cars.html">Our fleet</a><a href="index.html#why-us">Why Roam</a><a href="index.html#how-it-works">How it works</a></div>
+  <div class="col-6 col-lg-2"><h4>Good to know</h4><a href="#">Rental FAQs</a><a href="#">Driver requirements</a><a href="#">Roadside help</a></div>
+  <div class="col-lg-4 footer-contact"><h4>Need a co-pilot?</h4><p>We’re here, day or night.</p><a href="tel:+18005550142"><i class="fa-solid fa-phone" aria-hidden="true"></i> +1 (800) 555-0142</a><a href="mailto:hello@roam.rentals"><i class="fa-regular fa-envelope" aria-hidden="true"></i> hello@roam.rentals</a></div>
+</div><div class="footer-bottom"><span>© <span id="currentYear">2026</span> Roam Rentals. Go make a memory.</span><div><a href="#">Privacy</a><a href="#">Terms</a></div><span class="footer-made">Made for the long way round <i class="fa-solid fa-heart" aria-hidden="true"></i></span></div></div></footer>
+
+<dialog class="photo-preview" id="photoPreview" aria-label="Vehicle photo preview"><div class="preview-toolbar"><span id="previewCaption">Vehicle photo</span><button type="button" id="closePreview" aria-label="Close photo preview"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button></div><button class="preview-nav preview-prev" type="button" id="previewPrev" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button><img id="previewImage" src="assets/images/vehicle-trailblazer.png" alt=""><button class="preview-nav preview-next" type="button" id="previewNext" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button></dialog>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/car-details.js"></script>
+</body>
+</html>
